@@ -1,0 +1,18 @@
+{
+  "title": "FurnishScope Furniture Specs & Buying Guides",
+  "id": "usoftglobal/furnishscope-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "572 Furniture & Home Furnishings product specs, USD price bands & 250 buying gu…",
+  "description": "Structured open dataset of 572 verified furniture & home furnishings product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 14 categories. Curated from FurnishScope (https://furnishscope.com/en) and live buying guides (https://furnishscope.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "furniture-home-furnishings",
+    "furnishscope"
+  ]
+}

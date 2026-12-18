@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "title": "Housewares Guide: Home Gear & Housewares Product Specifications, Price Bands & Buying Guides Dataset (2026.12)",
+    "upload_type": "dataset",
+    "description": "<p>Structured open dataset for <strong>Home Gear & Housewares</strong> curated from <a href=\"https://housewaresguide.com/en\">Housewares Guide (housewaresguide.com)</a>. Contains 1,177 verified product entities with observed USD market price ranges and technical specifications (<code>products.csv</code>), plus 250 structured buying guides with FAQs and selection criteria (<code>buying_guides.json</code>) spanning 21 categories (of 3,745 live guides in source as of 2026-12-18).</p>",
+    "creators": [
+      {
+        "name": "Skillflare Data Research",
+        "affiliation": "Skillflare Open Data Initiative"
+      }
+    ],
+    "keywords": [
+      "Home Gear & Housewares",
+      "product specifications",
+      "buying guides",
+      "price benchmarks",
+      "open dataset",
+      "housewaresguide.com"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "eng",
+    "version": "2026.12",
+    "related_identifiers": [
+      {
+        "identifier": "https://housewaresguide.com/en",
+        "relation": "isDerivedFrom",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "https://github.com/usoftglobal/open-home-kitchen-living-datasets/tree/main/datasets/housewaresguide",
+        "relation": "isSupplementTo",
+        "resource_type": "dataset"
+      }
+    ]
+  }
+}

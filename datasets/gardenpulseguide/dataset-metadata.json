@@ -1,0 +1,18 @@
+{
+  "title": "GardenPulse Guide Garden & Patio Gear Specs",
+  "id": "usoftglobal/gardenpulseguide-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "964 Garden, Yard & Outdoor Living product specs, USD price bands & 250 buying g…",
+  "description": "Structured open dataset of 964 verified garden, yard & outdoor living product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 23 categories. Curated from GardenPulse Guide (https://gardenpulseguide.com/en) and live buying guides (https://gardenpulseguide.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "garden-yard-outdoor-living",
+    "gardenpulseguide"
+  ]
+}

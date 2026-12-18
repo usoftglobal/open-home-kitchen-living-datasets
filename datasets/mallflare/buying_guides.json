@@ -1,0 +1,2264 @@
+{
+  "dataset": "mallflare-category-hubs",
+  "site_name": "MallFlare",
+  "domain": "mallflare.com",
+  "vertical": "Cross-Category Direct Retail Catalog",
+  "site_url": "https://mallflare.com/",
+  "license": "CC-BY-4.0",
+  "snapshot_date": "2026-12-18",
+  "total_live_category_hubs_in_source": 547,
+  "total_listed_skus_in_source": 56645,
+  "exported_hub_count": 250,
+  "category_hubs": [
+    {
+      "category_key": "wall-signs-plaques",
+      "category_name": "Metal Signs & Wall Plaques",
+      "landing_slug": "mallflare-hub-wall-signs-plaques-460dbbe5d9",
+      "listed_product_count": 1948,
+      "monthly_search_demand": 65450,
+      "taxonomy_path": "Home & Household > Metal Signs & Wall Plaques",
+      "url": "https://mallflare.com/mallflare-hub-wall-signs-plaques-460dbbe5d9"
+    },
+    {
+      "category_key": "patio-furniture",
+      "category_name": "Patio Furniture",
+      "landing_slug": "mallflare-hub-patio-furniture-5bbd6a05ad",
+      "listed_product_count": 1750,
+      "monthly_search_demand": 2404430,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Patio Furniture",
+      "url": "https://mallflare.com/mallflare-hub-patio-furniture-5bbd6a05ad"
+    },
+    {
+      "category_key": "christmas-decorations",
+      "category_name": "Christmas Decorations",
+      "landing_slug": "mallflare-hub-christmas-decorations-5c6252cdcf",
+      "listed_product_count": 1549,
+      "monthly_search_demand": 1492270,
+      "taxonomy_path": "Crafts & Party Supplies > Christmas Decorations",
+      "url": "https://mallflare.com/mallflare-hub-christmas-decorations-5c6252cdcf"
+    },
+    {
+      "category_key": "womens-clothing",
+      "category_name": "Women's Clothing",
+      "landing_slug": "mallflare-hub-womens-clothing-af5579b60b",
+      "listed_product_count": 1442,
+      "monthly_search_demand": 1200420,
+      "taxonomy_path": "Fashion, Bags & Luggage > Women's Clothing",
+      "url": "https://mallflare.com/mallflare-hub-womens-clothing-af5579b60b"
+    },
+    {
+      "category_key": "car-suspension-steering-brakes",
+      "category_name": "Suspension, Steering & Brake Parts",
+      "landing_slug": "mallflare-hub-car-suspension-steering-brakes-b0558b9022",
+      "listed_product_count": 1273,
+      "monthly_search_demand": 1151240,
+      "taxonomy_path": "Car Accessories > Car & Truck Replacement Parts > Suspension, Steering & Brake Parts",
+      "url": "https://mallflare.com/mallflare-hub-car-suspension-steering-brakes-b0558b9022"
+    },
+    {
+      "category_key": "car-engine-exhaust-parts",
+      "category_name": "Engine, Exhaust & Fuel System Parts",
+      "landing_slug": "mallflare-hub-car-engine-exhaust-parts-a971b73e78",
+      "listed_product_count": 1185,
+      "monthly_search_demand": 1916930,
+      "taxonomy_path": "Car Accessories > Car & Truck Replacement Parts > Engine, Exhaust & Fuel System Parts",
+      "url": "https://mallflare.com/mallflare-hub-car-engine-exhaust-parts-a971b73e78"
+    },
+    {
+      "category_key": "paper-laundry-cleaning",
+      "category_name": "Household Cleaning & Paper Supplies",
+      "landing_slug": "mallflare-hub-paper-laundry-cleaning-831a009e53",
+      "listed_product_count": 1163,
+      "monthly_search_demand": 1307950,
+      "taxonomy_path": "Home & Household > Household Cleaning & Paper Supplies",
+      "url": "https://mallflare.com/mallflare-hub-paper-laundry-cleaning-831a009e53"
+    },
+    {
+      "category_key": "ride-on-toys",
+      "category_name": "Ride-On Toys",
+      "landing_slug": "mallflare-hub-ride-on-toys-5f19b041b1",
+      "listed_product_count": 1082,
+      "monthly_search_demand": 846000,
+      "taxonomy_path": "Toys, Games & Hobbies > Ride-On Toys",
+      "url": "https://mallflare.com/mallflare-hub-ride-on-toys-5f19b041b1"
+    },
+    {
+      "category_key": "home-storage-organization",
+      "category_name": "Home Storage & Organization",
+      "landing_slug": "mallflare-hub-home-storage-organization-bfb09ae4d8",
+      "listed_product_count": 1077,
+      "monthly_search_demand": 576420,
+      "taxonomy_path": "Home & Household > Home Storage & Organization",
+      "url": "https://mallflare.com/mallflare-hub-home-storage-organization-bfb09ae4d8"
+    },
+    {
+      "category_key": "desks-office-chairs-filing-furniture",
+      "category_name": "Desks, Office Chairs & Filing Furniture",
+      "landing_slug": "mallflare-hub-desks-office-chairs-filing-furniture-a0587927f6",
+      "listed_product_count": 986,
+      "monthly_search_demand": 1193010,
+      "taxonomy_path": "Furniture & Mattresses > Desks, Office Chairs & Filing Furniture",
+      "url": "https://mallflare.com/mallflare-hub-desks-office-chairs-filing-furniture-a0587927f6"
+    },
+    {
+      "category_key": "coffee-side-living-room-tables",
+      "category_name": "Coffee, Side & Living Room Tables",
+      "landing_slug": "mallflare-hub-coffee-side-living-room-tables-81afe8a390",
+      "listed_product_count": 923,
+      "monthly_search_demand": 787250,
+      "taxonomy_path": "Furniture & Mattresses > Coffee, Side & Living Room Tables",
+      "url": "https://mallflare.com/mallflare-hub-coffee-side-living-room-tables-81afe8a390"
+    },
+    {
+      "category_key": "outdoor-structures-shade-awnings",
+      "category_name": "Outdoor Structures, Shade & Awnings",
+      "landing_slug": "mallflare-hub-outdoor-structures-shade-awnings-adbbac1ca8",
+      "listed_product_count": 896,
+      "monthly_search_demand": 1187960,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Outdoor Structures, Shade & Awnings",
+      "url": "https://mallflare.com/mallflare-hub-outdoor-structures-shade-awnings-adbbac1ca8"
+    },
+    {
+      "category_key": "raised-garden-beds-planters",
+      "category_name": "Raised Garden Beds & Planters",
+      "landing_slug": "mallflare-hub-raised-garden-beds-planters-17d6041d29",
+      "listed_product_count": 823,
+      "monthly_search_demand": 593480,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Raised Garden Beds & Planters",
+      "url": "https://mallflare.com/mallflare-hub-raised-garden-beds-planters-17d6041d29"
+    },
+    {
+      "category_key": "cabinets-sideboards-tv-stands",
+      "category_name": "Cabinets, Sideboards & TV Stands",
+      "landing_slug": "mallflare-hub-cabinets-sideboards-tv-stands-b165bb0551",
+      "listed_product_count": 812,
+      "monthly_search_demand": 1402320,
+      "taxonomy_path": "Furniture & Mattresses > Cabinets, Sideboards & TV Stands",
+      "url": "https://mallflare.com/mallflare-hub-cabinets-sideboards-tv-stands-b165bb0551"
+    },
+    {
+      "category_key": "outdoor-lighting-decor",
+      "category_name": "Outdoor Lighting & Decor",
+      "landing_slug": "mallflare-hub-outdoor-lighting-decor-3bbebf1fa5",
+      "listed_product_count": 712,
+      "monthly_search_demand": 693390,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Outdoor Lighting & Decor",
+      "url": "https://mallflare.com/mallflare-hub-outdoor-lighting-decor-3bbebf1fa5"
+    },
+    {
+      "category_key": "skincare",
+      "category_name": "Skincare",
+      "landing_slug": "mallflare-hub-skincare-b87a5d2661",
+      "listed_product_count": 696,
+      "monthly_search_demand": 1347010,
+      "taxonomy_path": "Beauty & Personal Care > Skincare",
+      "url": "https://mallflare.com/mallflare-hub-skincare-b87a5d2661"
+    },
+    {
+      "category_key": "dining-tables-chairs-sets",
+      "category_name": "Dining Tables, Chairs & Sets",
+      "landing_slug": "mallflare-hub-dining-tables-chairs-sets-94d3fbd7d9",
+      "listed_product_count": 692,
+      "monthly_search_demand": 859400,
+      "taxonomy_path": "Furniture & Mattresses > Dining Tables, Chairs & Sets",
+      "url": "https://mallflare.com/mallflare-hub-dining-tables-chairs-sets-94d3fbd7d9"
+    },
+    {
+      "category_key": "bathroom-furniture-storage",
+      "category_name": "Bathroom Furniture & Storage",
+      "landing_slug": "mallflare-hub-bathroom-furniture-storage-88c491dd88",
+      "listed_product_count": 672,
+      "monthly_search_demand": 778300,
+      "taxonomy_path": "Furniture & Mattresses > Bathroom Furniture & Storage",
+      "url": "https://mallflare.com/mallflare-hub-bathroom-furniture-storage-88c491dd88"
+    },
+    {
+      "category_key": "bookcases-shelving-home-organization",
+      "category_name": "Bookcases, Shelving & Home Organization",
+      "landing_slug": "mallflare-hub-bookcases-shelving-home-organization-4a9cea6f87",
+      "listed_product_count": 665,
+      "monthly_search_demand": 889250,
+      "taxonomy_path": "Furniture & Mattresses > Bookcases, Shelving & Home Organization",
+      "url": "https://mallflare.com/mallflare-hub-bookcases-shelving-home-organization-4a9cea6f87"
+    },
+    {
+      "category_key": "car-body-interior-hardware",
+      "category_name": "Body, Interior & Hardware Parts",
+      "landing_slug": "mallflare-hub-car-body-interior-hardware-45fc36d701",
+      "listed_product_count": 648,
+      "monthly_search_demand": 2179520,
+      "taxonomy_path": "Car Accessories > Car & Truck Replacement Parts > Body, Interior & Hardware Parts",
+      "url": "https://mallflare.com/mallflare-hub-car-body-interior-hardware-45fc36d701"
+    },
+    {
+      "category_key": "pet-crates-kennels-playpens",
+      "category_name": "Pet Crates, Kennels & Playpens",
+      "landing_slug": "mallflare-hub-pet-crates-kennels-playpens-a10b92c046",
+      "listed_product_count": 566,
+      "monthly_search_demand": 618430,
+      "taxonomy_path": "Pet Supplies > Pet Crates, Kennels & Playpens",
+      "url": "https://mallflare.com/mallflare-hub-pet-crates-kennels-playpens-a10b92c046"
+    },
+    {
+      "category_key": "wardrobes-dressers-bedroom-storage",
+      "category_name": "Wardrobes, Dressers & Bedroom Storage",
+      "landing_slug": "mallflare-hub-wardrobes-dressers-bedroom-storage-61046985dd",
+      "listed_product_count": 545,
+      "monthly_search_demand": 614160,
+      "taxonomy_path": "Furniture & Mattresses > Wardrobes, Dressers & Bedroom Storage",
+      "url": "https://mallflare.com/mallflare-hub-wardrobes-dressers-bedroom-storage-61046985dd"
+    },
+    {
+      "category_key": "plumbing-fixtures-sanitary-ware",
+      "category_name": "Plumbing Fixtures & Sanitary Ware",
+      "landing_slug": "mallflare-hub-plumbing-fixtures-sanitary-ware-a6bcb66ba7",
+      "listed_product_count": 523,
+      "monthly_search_demand": 728070,
+      "taxonomy_path": "Building Materials, Products & Prefab Systems > Plumbing Fixtures & Sanitary Ware",
+      "url": "https://mallflare.com/mallflare-hub-plumbing-fixtures-sanitary-ware-a6bcb66ba7"
+    },
+    {
+      "category_key": "sofas-sectionals-armchairs",
+      "category_name": "Sofas, Sectionals & Armchairs",
+      "landing_slug": "mallflare-hub-sofas-sectionals-armchairs-beb5a58174",
+      "listed_product_count": 522,
+      "monthly_search_demand": 1006740,
+      "taxonomy_path": "Furniture & Mattresses > Sofas, Sectionals & Armchairs",
+      "url": "https://mallflare.com/mallflare-hub-sofas-sectionals-armchairs-beb5a58174"
+    },
+    {
+      "category_key": "car-care",
+      "category_name": "Car Care",
+      "landing_slug": "mallflare-hub-car-care-b3f3a14aee",
+      "listed_product_count": 514,
+      "monthly_search_demand": 1142680,
+      "taxonomy_path": "Car Accessories > Car Care",
+      "url": "https://mallflare.com/mallflare-hub-car-care-b3f3a14aee"
+    },
+    {
+      "category_key": "lamps-indoor-lighting",
+      "category_name": "Lamps & Indoor Lighting",
+      "landing_slug": "mallflare-hub-lamps-indoor-lighting-fa7febc9c1",
+      "listed_product_count": 488,
+      "monthly_search_demand": 489720,
+      "taxonomy_path": "Home & Household > Lamps & Indoor Lighting",
+      "url": "https://mallflare.com/mallflare-hub-lamps-indoor-lighting-fa7febc9c1"
+    },
+    {
+      "category_key": "benches-stools-ottomans-entryway",
+      "category_name": "Benches, Stools, Ottomans & Entryway Furniture",
+      "landing_slug": "mallflare-hub-benches-stools-ottomans-entryway-ce9f575f66",
+      "listed_product_count": 480,
+      "monthly_search_demand": 384440,
+      "taxonomy_path": "Furniture & Mattresses > Benches, Stools, Ottomans & Entryway Furniture",
+      "url": "https://mallflare.com/mallflare-hub-benches-stools-ottomans-entryway-ce9f575f66"
+    },
+    {
+      "category_key": "fragrance-body-care",
+      "category_name": "Fragrance & Body Care",
+      "landing_slug": "mallflare-hub-fragrance-body-care-9db72fcd1f",
+      "listed_product_count": 478,
+      "monthly_search_demand": 2097010,
+      "taxonomy_path": "Beauty & Personal Care > Fragrance & Body Care",
+      "url": "https://mallflare.com/mallflare-hub-fragrance-body-care-9db72fcd1f"
+    },
+    {
+      "category_key": "mirrors-wall-decor-accessories",
+      "category_name": "Mirrors, Wall Decor & Decorative Accessories",
+      "landing_slug": "mallflare-hub-mirrors-wall-decor-accessories-51d0aca7af",
+      "listed_product_count": 466,
+      "monthly_search_demand": 904270,
+      "taxonomy_path": "Home & Household > Mirrors, Wall Decor & Decorative Accessories",
+      "url": "https://mallflare.com/mallflare-hub-mirrors-wall-decor-accessories-51d0aca7af"
+    },
+    {
+      "category_key": "pet-beds-furniture",
+      "category_name": "Pet Beds & Cat Trees",
+      "landing_slug": "mallflare-hub-pet-beds-furniture-5c9b2c6b4b",
+      "listed_product_count": 463,
+      "monthly_search_demand": 792540,
+      "taxonomy_path": "Pet Supplies > Pet Beds & Cat Trees",
+      "url": "https://mallflare.com/mallflare-hub-pet-beds-furniture-5c9b2c6b4b"
+    },
+    {
+      "category_key": "hand-tools",
+      "category_name": "Hand Tools",
+      "landing_slug": "mallflare-hub-hand-tools-c633abd295",
+      "listed_product_count": 441,
+      "monthly_search_demand": 756090,
+      "taxonomy_path": "Tools & Home Improvement > Hand Tools",
+      "url": "https://mallflare.com/mallflare-hub-hand-tools-c633abd295"
+    },
+    {
+      "category_key": "car-cooling-ac-heating",
+      "category_name": "Cooling, A/C & Heating Parts",
+      "landing_slug": "mallflare-hub-car-cooling-ac-heating-203f28b56e",
+      "listed_product_count": 437,
+      "monthly_search_demand": 90060,
+      "taxonomy_path": "Car Accessories > Car & Truck Replacement Parts > Cooling, A/C & Heating Parts",
+      "url": "https://mallflare.com/mallflare-hub-car-cooling-ac-heating-203f28b56e"
+    },
+    {
+      "category_key": "car-garage-equipment",
+      "category_name": "Garage & Shop Equipment",
+      "landing_slug": "mallflare-hub-car-garage-equipment-9b04ffe31f",
+      "listed_product_count": 427,
+      "monthly_search_demand": 955470,
+      "taxonomy_path": "Car Accessories > Garage & Shop Equipment",
+      "url": "https://mallflare.com/mallflare-hub-car-garage-equipment-9b04ffe31f"
+    },
+    {
+      "category_key": "bedding-linens-home-textiles",
+      "category_name": "Bedding, Linens & Home Textiles",
+      "landing_slug": "mallflare-hub-bedding-linens-home-textiles-2e224fe5d7",
+      "listed_product_count": 426,
+      "monthly_search_demand": 1382600,
+      "taxonomy_path": "Home & Household > Bedding, Linens & Home Textiles",
+      "url": "https://mallflare.com/mallflare-hub-bedding-linens-home-textiles-2e224fe5d7"
+    },
+    {
+      "category_key": "chicken-coops-runs",
+      "category_name": "Chicken Coops & Runs",
+      "landing_slug": "mallflare-hub-chicken-coops-runs-1e1b19990e",
+      "listed_product_count": 425,
+      "monthly_search_demand": 1203040,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Backyard Chicken > Chicken Coops & Runs",
+      "url": "https://mallflare.com/mallflare-hub-chicken-coops-runs-1e1b19990e"
+    },
+    {
+      "category_key": "beds-headboards-bedroom-sets",
+      "category_name": "Beds, Headboards & Bedroom Sets",
+      "landing_slug": "mallflare-hub-beds-headboards-bedroom-sets-c05515fb0d",
+      "listed_product_count": 405,
+      "monthly_search_demand": 1226960,
+      "taxonomy_path": "Furniture & Mattresses > Beds, Headboards & Bedroom Sets",
+      "url": "https://mallflare.com/mallflare-hub-beds-headboards-bedroom-sets-c05515fb0d"
+    },
+    {
+      "category_key": "makeup",
+      "category_name": "Makeup",
+      "landing_slug": "mallflare-hub-makeup-d5a5256c1c",
+      "listed_product_count": 405,
+      "monthly_search_demand": 703340,
+      "taxonomy_path": "Beauty & Personal Care > Makeup",
+      "url": "https://mallflare.com/mallflare-hub-makeup-d5a5256c1c"
+    },
+    {
+      "category_key": "air-comfort",
+      "category_name": "Fans, Heaters & Humidifiers",
+      "landing_slug": "mallflare-hub-air-comfort-f430c1e194",
+      "listed_product_count": 400,
+      "monthly_search_demand": 970090,
+      "taxonomy_path": "Home & Household > Fans, Heaters & Humidifiers",
+      "url": "https://mallflare.com/mallflare-hub-air-comfort-f430c1e194"
+    },
+    {
+      "category_key": "pet-grooming-cleaning",
+      "category_name": "Pet Grooming & Cleaning",
+      "landing_slug": "mallflare-hub-pet-grooming-cleaning-90edab0ef1",
+      "listed_product_count": 391,
+      "monthly_search_demand": 191820,
+      "taxonomy_path": "Pet Supplies > Pet Grooming & Cleaning",
+      "url": "https://mallflare.com/mallflare-hub-pet-grooming-cleaning-90edab0ef1"
+    },
+    {
+      "category_key": "kids-nursery-furniture",
+      "category_name": "Kids' & Nursery Furniture",
+      "landing_slug": "mallflare-hub-kids-nursery-furniture-5c5c2c30d1",
+      "listed_product_count": 386,
+      "monthly_search_demand": 253950,
+      "taxonomy_path": "Furniture & Mattresses > Kids' & Nursery Furniture",
+      "url": "https://mallflare.com/mallflare-hub-kids-nursery-furniture-5c5c2c30d1"
+    },
+    {
+      "category_key": "instrument-accessories",
+      "category_name": "Instrument Accessories",
+      "landing_slug": "mallflare-hub-instrument-accessories-f8f0a966ac",
+      "listed_product_count": 362,
+      "monthly_search_demand": 256960,
+      "taxonomy_path": "Musical Instruments & Pro Audio > Instrument Accessories",
+      "url": "https://mallflare.com/mallflare-hub-instrument-accessories-f8f0a966ac"
+    },
+    {
+      "category_key": "camping-furniture",
+      "category_name": "Camping Chairs & Tables",
+      "landing_slug": "mallflare-hub-camping-furniture-b7e6a77c18",
+      "listed_product_count": 359,
+      "monthly_search_demand": 284040,
+      "taxonomy_path": "Sports & Outdoor Gear > Camping & Hiking > Camping Chairs & Tables",
+      "url": "https://mallflare.com/mallflare-hub-camping-furniture-b7e6a77c18"
+    },
+    {
+      "category_key": "bird-small-animal-supplies",
+      "category_name": "Bird & Small Animal Supplies",
+      "landing_slug": "mallflare-hub-bird-small-animal-supplies-5f8db31f62",
+      "listed_product_count": 349,
+      "monthly_search_demand": 367090,
+      "taxonomy_path": "Pet Supplies > Bird & Small Animal Supplies",
+      "url": "https://mallflare.com/mallflare-hub-bird-small-animal-supplies-5f8db31f62"
+    },
+    {
+      "category_key": "throw-pillows-cushion-covers",
+      "category_name": "Throw Pillows & Cushion Covers",
+      "landing_slug": "mallflare-hub-throw-pillows-cushion-covers-f4ae1d8c27",
+      "listed_product_count": 344,
+      "monthly_search_demand": 232400,
+      "taxonomy_path": "Home & Household > Throw Pillows & Cushion Covers",
+      "url": "https://mallflare.com/mallflare-hub-throw-pillows-cushion-covers-f4ae1d8c27"
+    },
+    {
+      "category_key": "greenhouse-hydroponics",
+      "category_name": "Greenhouse & Hydroponics",
+      "landing_slug": "mallflare-hub-greenhouse-hydroponics-0456ecde4a",
+      "listed_product_count": 342,
+      "monthly_search_demand": 532970,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Greenhouse & Hydroponics",
+      "url": "https://mallflare.com/mallflare-hub-greenhouse-hydroponics-0456ecde4a"
+    },
+    {
+      "category_key": "garden-tools",
+      "category_name": "Garden Tools",
+      "landing_slug": "mallflare-hub-garden-tools-da13854f62",
+      "listed_product_count": 331,
+      "monthly_search_demand": 596050,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Garden Tools",
+      "url": "https://mallflare.com/mallflare-hub-garden-tools-da13854f62"
+    },
+    {
+      "category_key": "car-electrical-sensors-switches",
+      "category_name": "Electrical, Sensors & Switches",
+      "landing_slug": "mallflare-hub-car-electrical-sensors-switches-f2aba797ae",
+      "listed_product_count": 320,
+      "monthly_search_demand": 702580,
+      "taxonomy_path": "Car Accessories > Car & Truck Replacement Parts > Electrical, Sensors & Switches",
+      "url": "https://mallflare.com/mallflare-hub-car-electrical-sensors-switches-f2aba797ae"
+    },
+    {
+      "category_key": "bath-fixtures-accessories",
+      "category_name": "Bathroom Accessories",
+      "landing_slug": "mallflare-hub-bath-fixtures-accessories-17659ac43b",
+      "listed_product_count": 319,
+      "monthly_search_demand": 1315100,
+      "taxonomy_path": "Home & Household > Bathroom Accessories",
+      "url": "https://mallflare.com/mallflare-hub-bath-fixtures-accessories-17659ac43b"
+    },
+    {
+      "category_key": "towing-roof-racks-cargo",
+      "category_name": "Towing, Roof Racks & Cargo",
+      "landing_slug": "mallflare-hub-towing-roof-racks-cargo-b4a6429d8a",
+      "listed_product_count": 316,
+      "monthly_search_demand": 1208860,
+      "taxonomy_path": "Car Accessories > Towing, Roof Racks & Cargo",
+      "url": "https://mallflare.com/mallflare-hub-towing-roof-racks-cargo-b4a6429d8a"
+    },
+    {
+      "category_key": "shoe-storage-display",
+      "category_name": "Shoe Storage & Display",
+      "landing_slug": "mallflare-hub-shoe-storage-display-144458eddb",
+      "listed_product_count": 313,
+      "monthly_search_demand": 349780,
+      "taxonomy_path": "Fashion, Bags & Luggage > Shoes & Sneakers > Shoe Storage & Display",
+      "url": "https://mallflare.com/mallflare-hub-shoe-storage-display-144458eddb"
+    },
+    {
+      "category_key": "outdoor-play-equipment",
+      "category_name": "Outdoor Play Equipment",
+      "landing_slug": "mallflare-hub-outdoor-play-equipment-ce7878b491",
+      "listed_product_count": 313,
+      "monthly_search_demand": 295260,
+      "taxonomy_path": "Toys, Games & Hobbies > Outdoor Play Equipment",
+      "url": "https://mallflare.com/mallflare-hub-outdoor-play-equipment-ce7878b491"
+    },
+    {
+      "category_key": "car-coatings-waxes",
+      "category_name": "Car Coatings, Waxes & Sealants",
+      "landing_slug": "mallflare-hub-car-coatings-waxes-c1a3a64d09",
+      "listed_product_count": 304,
+      "monthly_search_demand": 224770,
+      "taxonomy_path": "Car Accessories > Car Care > Car Coatings, Waxes & Sealants",
+      "url": "https://mallflare.com/mallflare-hub-car-coatings-waxes-c1a3a64d09"
+    },
+    {
+      "category_key": "garage-storage",
+      "category_name": "Garage Storage",
+      "landing_slug": "mallflare-hub-garage-storage-314499cfb5",
+      "listed_product_count": 298,
+      "monthly_search_demand": 903660,
+      "taxonomy_path": "Tools & Home Improvement > Garage Storage",
+      "url": "https://mallflare.com/mallflare-hub-garage-storage-314499cfb5"
+    },
+    {
+      "category_key": "rugs-curtains-blinds-window-treatments",
+      "category_name": "Rugs, Curtains, Blinds & Window Treatments",
+      "landing_slug": "mallflare-hub-rugs-curtains-blinds-window-treatments-fcd5652038",
+      "listed_product_count": 292,
+      "monthly_search_demand": 497720,
+      "taxonomy_path": "Home & Household > Rugs, Curtains, Blinds & Window Treatments",
+      "url": "https://mallflare.com/mallflare-hub-rugs-curtains-blinds-window-treatments-fcd5652038"
+    },
+    {
+      "category_key": "kitchen-storage-organization",
+      "category_name": "Kitchen Storage & Organization",
+      "landing_slug": "mallflare-hub-kitchen-storage-organization-1dd1fa09fa",
+      "listed_product_count": 287,
+      "monthly_search_demand": 179130,
+      "taxonomy_path": "Kitchen Gear > Kitchen Storage & Organization",
+      "url": "https://mallflare.com/mallflare-hub-kitchen-storage-organization-1dd1fa09fa"
+    },
+    {
+      "category_key": "garden-fencing-privacy-screens",
+      "category_name": "Garden Fencing & Privacy Screens",
+      "landing_slug": "mallflare-hub-garden-fencing-privacy-screens-8445c92112",
+      "listed_product_count": 282,
+      "monthly_search_demand": 214610,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Garden Fencing & Privacy Screens",
+      "url": "https://mallflare.com/mallflare-hub-garden-fencing-privacy-screens-8445c92112"
+    },
+    {
+      "category_key": "preschool-pretend-outdoor-toys",
+      "category_name": "Preschool & Pretend Play Toys",
+      "landing_slug": "mallflare-hub-preschool-pretend-outdoor-toys-5b15af40d5",
+      "listed_product_count": 280,
+      "monthly_search_demand": 109080,
+      "taxonomy_path": "Toys, Games & Hobbies > Preschool & Pretend Play Toys",
+      "url": "https://mallflare.com/mallflare-hub-preschool-pretend-outdoor-toys-5b15af40d5"
+    },
+    {
+      "category_key": "halloween-decorations",
+      "category_name": "Halloween Decorations",
+      "landing_slug": "mallflare-hub-halloween-decorations-fda44c8b9e",
+      "listed_product_count": 279,
+      "monthly_search_demand": 216420,
+      "taxonomy_path": "Crafts & Party Supplies > Halloween Decorations",
+      "url": "https://mallflare.com/mallflare-hub-halloween-decorations-fda44c8b9e"
+    },
+    {
+      "category_key": "power-tools",
+      "category_name": "Power Tools",
+      "landing_slug": "mallflare-hub-power-tools-87f8a32d8c",
+      "listed_product_count": 276,
+      "monthly_search_demand": 1013080,
+      "taxonomy_path": "Tools & Home Improvement > Power Tools",
+      "url": "https://mallflare.com/mallflare-hub-power-tools-87f8a32d8c"
+    },
+    {
+      "category_key": "health-monitors-medical-aids",
+      "category_name": "Health Monitors & Medical Aids",
+      "landing_slug": "mallflare-hub-health-monitors-medical-aids-ae4e21cabd",
+      "listed_product_count": 276,
+      "monthly_search_demand": 277690,
+      "taxonomy_path": "Beauty & Personal Care > Health Monitors & Medical Aids",
+      "url": "https://mallflare.com/mallflare-hub-health-monitors-medical-aids-ae4e21cabd"
+    },
+    {
+      "category_key": "car-transmission-drivetrain",
+      "category_name": "Transmission & Drivetrain Parts",
+      "landing_slug": "mallflare-hub-car-transmission-drivetrain-74cdbc8bb6",
+      "listed_product_count": 275,
+      "monthly_search_demand": 4314500,
+      "taxonomy_path": "Car Accessories > Car & Truck Replacement Parts > Transmission & Drivetrain Parts",
+      "url": "https://mallflare.com/mallflare-hub-car-transmission-drivetrain-74cdbc8bb6"
+    },
+    {
+      "category_key": "tableware-drinkware-serving",
+      "category_name": "Tableware, Drinkware & Serving",
+      "landing_slug": "mallflare-hub-tableware-drinkware-serving-04e5cbc09d",
+      "listed_product_count": 263,
+      "monthly_search_demand": 675670,
+      "taxonomy_path": "Kitchen Gear > Tableware, Drinkware & Serving",
+      "url": "https://mallflare.com/mallflare-hub-tableware-drinkware-serving-04e5cbc09d"
+    },
+    {
+      "category_key": "travel-luggage",
+      "category_name": "Travel Luggage",
+      "landing_slug": "mallflare-hub-travel-luggage-6ac8bb668c",
+      "listed_product_count": 256,
+      "monthly_search_demand": 295300,
+      "taxonomy_path": "Fashion, Bags & Luggage > Travel Luggage",
+      "url": "https://mallflare.com/mallflare-hub-travel-luggage-6ac8bb668c"
+    },
+    {
+      "category_key": "home-gym-equipment",
+      "category_name": "Home Gym Equipment",
+      "landing_slug": "mallflare-hub-home-gym-equipment-100db5b94c",
+      "listed_product_count": 255,
+      "monthly_search_demand": 1388070,
+      "taxonomy_path": "Sports & Outdoor Gear > Home Gym Equipment",
+      "url": "https://mallflare.com/mallflare-hub-home-gym-equipment-100db5b94c"
+    },
+    {
+      "category_key": "mens-clothing",
+      "category_name": "Men's Clothing",
+      "landing_slug": "mallflare-hub-mens-clothing-c539d64e43",
+      "listed_product_count": 251,
+      "monthly_search_demand": 280560,
+      "taxonomy_path": "Fashion, Bags & Luggage > Men's Clothing",
+      "url": "https://mallflare.com/mallflare-hub-mens-clothing-c539d64e43"
+    },
+    {
+      "category_key": "laundry-garment-care",
+      "category_name": "Laundry & Garment Care",
+      "landing_slug": "mallflare-hub-laundry-garment-care-27ae79bed4",
+      "listed_product_count": 247,
+      "monthly_search_demand": 803360,
+      "taxonomy_path": "Home & Household > Laundry & Garment Care",
+      "url": "https://mallflare.com/mallflare-hub-laundry-garment-care-27ae79bed4"
+    },
+    {
+      "category_key": "artificial-plants-flowers",
+      "category_name": "Artificial Plants & Flowers",
+      "landing_slug": "mallflare-hub-artificial-plants-flowers-85d1c4ecd8",
+      "listed_product_count": 246,
+      "monthly_search_demand": 426990,
+      "taxonomy_path": "Home & Household > Artificial Plants & Flowers",
+      "url": "https://mallflare.com/mallflare-hub-artificial-plants-flowers-85d1c4ecd8"
+    },
+    {
+      "category_key": "pet-food-treats-litter",
+      "category_name": "Pet Food, Treats & Litter",
+      "landing_slug": "mallflare-hub-pet-food-treats-litter-e467409697",
+      "listed_product_count": 241,
+      "monthly_search_demand": 2227740,
+      "taxonomy_path": "Pet Supplies > Pet Food, Treats & Litter",
+      "url": "https://mallflare.com/mallflare-hub-pet-food-treats-litter-e467409697"
+    },
+    {
+      "category_key": "hair-care",
+      "category_name": "Hair Care",
+      "landing_slug": "mallflare-hub-hair-care-4ee649f214",
+      "listed_product_count": 241,
+      "monthly_search_demand": 904750,
+      "taxonomy_path": "Beauty & Personal Care > Hair Care",
+      "url": "https://mallflare.com/mallflare-hub-hair-care-4ee649f214"
+    },
+    {
+      "category_key": "party-supplies-balloons",
+      "category_name": "Party Supplies & Balloons",
+      "landing_slug": "mallflare-hub-party-supplies-balloons-ef494ef34f",
+      "listed_product_count": 233,
+      "monthly_search_demand": 358080,
+      "taxonomy_path": "Crafts & Party Supplies > Party Supplies & Balloons",
+      "url": "https://mallflare.com/mallflare-hub-party-supplies-balloons-ef494ef34f"
+    },
+    {
+      "category_key": "smart-pet-feeding",
+      "category_name": "Pet Bowls & Feeders",
+      "landing_slug": "mallflare-hub-smart-pet-feeding-8e2bc44179",
+      "listed_product_count": 232,
+      "monthly_search_demand": 167820,
+      "taxonomy_path": "Pet Supplies > Pet Bowls & Feeders",
+      "url": "https://mallflare.com/mallflare-hub-smart-pet-feeding-8e2bc44179"
+    },
+    {
+      "category_key": "exterior-protection-accessories",
+      "category_name": "Exterior Protection & Accessories",
+      "landing_slug": "mallflare-hub-exterior-protection-accessories-aca3af0a5d",
+      "listed_product_count": 231,
+      "monthly_search_demand": 248770,
+      "taxonomy_path": "Car Accessories > Exterior Protection & Accessories",
+      "url": "https://mallflare.com/mallflare-hub-exterior-protection-accessories-aca3af0a5d"
+    },
+    {
+      "category_key": "home-textiles-dining-storage",
+      "category_name": "Kitchen & Table Linens",
+      "landing_slug": "mallflare-hub-home-textiles-dining-storage-c7bb7e72d9",
+      "listed_product_count": 231,
+      "monthly_search_demand": 87690,
+      "taxonomy_path": "Kitchen Gear > Kitchen & Table Linens",
+      "url": "https://mallflare.com/mallflare-hub-home-textiles-dining-storage-c7bb7e72d9"
+    },
+    {
+      "category_key": "adult-toys",
+      "category_name": "Adult Toys",
+      "landing_slug": "mallflare-hub-adult-toys-519a294617",
+      "listed_product_count": 226,
+      "monthly_search_demand": 176620,
+      "taxonomy_path": "Adult Wellness > Adult Toys",
+      "url": "https://mallflare.com/mallflare-hub-adult-toys-519a294617"
+    },
+    {
+      "category_key": "pet-travel-safety",
+      "category_name": "Pet Travel & Safety",
+      "landing_slug": "mallflare-hub-pet-travel-safety-1c05291c95",
+      "listed_product_count": 222,
+      "monthly_search_demand": 145940,
+      "taxonomy_path": "Pet Supplies > Pet Travel & Safety",
+      "url": "https://mallflare.com/mallflare-hub-pet-travel-safety-1c05291c95"
+    },
+    {
+      "category_key": "car-polishers-compounds",
+      "category_name": "Car Polishers & Compounds",
+      "landing_slug": "mallflare-hub-car-polishers-compounds-a5c77cdfe3",
+      "listed_product_count": 221,
+      "monthly_search_demand": 279510,
+      "taxonomy_path": "Car Accessories > Car Care > Car Polishers & Compounds",
+      "url": "https://mallflare.com/mallflare-hub-car-polishers-compounds-a5c77cdfe3"
+    },
+    {
+      "category_key": "guitars-basses",
+      "category_name": "Guitars & Basses",
+      "landing_slug": "mallflare-hub-guitars-basses-cd7422c6b1",
+      "listed_product_count": 218,
+      "monthly_search_demand": 1222470,
+      "taxonomy_path": "Musical Instruments & Pro Audio > Guitars & Basses",
+      "url": "https://mallflare.com/mallflare-hub-guitars-basses-cd7422c6b1"
+    },
+    {
+      "category_key": "cookware-cutlery",
+      "category_name": "Cookware & Cutlery",
+      "landing_slug": "mallflare-hub-cookware-cutlery-8e97ca0498",
+      "listed_product_count": 217,
+      "monthly_search_demand": 1030950,
+      "taxonomy_path": "Kitchen Gear > Cookware & Cutlery",
+      "url": "https://mallflare.com/mallflare-hub-cookware-cutlery-8e97ca0498"
+    },
+    {
+      "category_key": "atv-utv-parts-accessories",
+      "category_name": "ATV & UTV Parts and Accessories",
+      "landing_slug": "mallflare-hub-atv-utv-parts-accessories-6a4748c69e",
+      "listed_product_count": 217,
+      "monthly_search_demand": 88690,
+      "taxonomy_path": "Motorcycles, ATVs, UTVs & Powersports > ATV & UTV Parts and Accessories",
+      "url": "https://mallflare.com/mallflare-hub-atv-utv-parts-accessories-6a4748c69e"
+    },
+    {
+      "category_key": "pools-spas",
+      "category_name": "Pools & Spas",
+      "landing_slug": "mallflare-hub-pools-spas-c2f4bef3da",
+      "listed_product_count": 211,
+      "monthly_search_demand": 2416090,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Pools & Spas",
+      "url": "https://mallflare.com/mallflare-hub-pools-spas-c2f4bef3da"
+    },
+    {
+      "category_key": "outdoor-storage",
+      "category_name": "Outdoor Storage",
+      "landing_slug": "mallflare-hub-outdoor-storage-0eba2110cb",
+      "listed_product_count": 206,
+      "monthly_search_demand": 516220,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Outdoor Storage",
+      "url": "https://mallflare.com/mallflare-hub-outdoor-storage-0eba2110cb"
+    },
+    {
+      "category_key": "figurines-statues-ornaments",
+      "category_name": "Figurines, Statues & Ornaments",
+      "landing_slug": "mallflare-hub-figurines-statues-ornaments-fb4ff2284c",
+      "listed_product_count": 205,
+      "monthly_search_demand": 410860,
+      "taxonomy_path": "Home & Household > Figurines, Statues & Ornaments",
+      "url": "https://mallflare.com/mallflare-hub-figurines-statues-ornaments-fb4ff2284c"
+    },
+    {
+      "category_key": "microfiber-interior-care",
+      "category_name": "Microfiber & Interior Care",
+      "landing_slug": "mallflare-hub-microfiber-interior-care-04f6eabf91",
+      "listed_product_count": 201,
+      "monthly_search_demand": 138510,
+      "taxonomy_path": "Car Accessories > Car Care > Microfiber & Interior Care",
+      "url": "https://mallflare.com/mallflare-hub-microfiber-interior-care-04f6eabf91"
+    },
+    {
+      "category_key": "necklaces-bracelets",
+      "category_name": "Necklaces & Bracelets",
+      "landing_slug": "mallflare-hub-necklaces-bracelets-d5009c91a1",
+      "listed_product_count": 194,
+      "monthly_search_demand": 1930840,
+      "taxonomy_path": "Jewelry & Watches > Necklaces & Bracelets",
+      "url": "https://mallflare.com/mallflare-hub-necklaces-bracelets-d5009c91a1"
+    },
+    {
+      "category_key": "nail-care-manicure",
+      "category_name": "Nail Care & Manicure",
+      "landing_slug": "mallflare-hub-nail-care-manicure-2fc5376dce",
+      "listed_product_count": 193,
+      "monthly_search_demand": 879630,
+      "taxonomy_path": "Beauty & Personal Care > Nail Care & Manicure",
+      "url": "https://mallflare.com/mallflare-hub-nail-care-manicure-2fc5376dce"
+    },
+    {
+      "category_key": "eau-de-parfum",
+      "category_name": "Eau de Parfum & Fragrance",
+      "landing_slug": "mallflare-hub-eau-de-parfum-10755a4782",
+      "listed_product_count": 190,
+      "monthly_search_demand": 1793870,
+      "taxonomy_path": "Beauty & Personal Care > Fragrance & Body Care > Eau de Parfum & Fragrance",
+      "url": "https://mallflare.com/mallflare-hub-eau-de-parfum-10755a4782"
+    },
+    {
+      "category_key": "grills-smokers",
+      "category_name": "BBQ Grills & Smokers",
+      "landing_slug": "mallflare-hub-grills-smokers-41a71ecc70",
+      "listed_product_count": 188,
+      "monthly_search_demand": 1982300,
+      "taxonomy_path": "Sports & Outdoor Gear > Outdoor Cooking > BBQ Grills & Smokers",
+      "url": "https://mallflare.com/mallflare-hub-grills-smokers-41a71ecc70"
+    },
+    {
+      "category_key": "lawn-care",
+      "category_name": "Lawn Care",
+      "landing_slug": "mallflare-hub-lawn-care-831240fdda",
+      "listed_product_count": 187,
+      "monthly_search_demand": 1271220,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Lawn Care",
+      "url": "https://mallflare.com/mallflare-hub-lawn-care-831240fdda"
+    },
+    {
+      "category_key": "food-prep",
+      "category_name": "Food Preparation",
+      "landing_slug": "mallflare-hub-food-prep-54460ef79b",
+      "listed_product_count": 186,
+      "monthly_search_demand": 464090,
+      "taxonomy_path": "Kitchen Gear > Food Preparation",
+      "url": "https://mallflare.com/mallflare-hub-food-prep-54460ef79b"
+    },
+    {
+      "category_key": "pet-health",
+      "category_name": "Pet Health",
+      "landing_slug": "mallflare-hub-pet-health-e1b609d1b3",
+      "listed_product_count": 180,
+      "monthly_search_demand": 25210,
+      "taxonomy_path": "Pet Supplies > Pet Health",
+      "url": "https://mallflare.com/mallflare-hub-pet-health-e1b609d1b3"
+    },
+    {
+      "category_key": "pet-training-gear",
+      "category_name": "Pet Training Gear",
+      "landing_slug": "mallflare-hub-pet-training-gear-d3c9571c73",
+      "listed_product_count": 179,
+      "monthly_search_demand": 232100,
+      "taxonomy_path": "Pet Supplies > Pet Training Gear",
+      "url": "https://mallflare.com/mallflare-hub-pet-training-gear-d3c9571c73"
+    },
+    {
+      "category_key": "plumbing-tools",
+      "category_name": "Plumbing Tools",
+      "landing_slug": "mallflare-hub-plumbing-tools-7c27f29b33",
+      "listed_product_count": 178,
+      "monthly_search_demand": 274450,
+      "taxonomy_path": "Tools & Home Improvement > Plumbing Tools",
+      "url": "https://mallflare.com/mallflare-hub-plumbing-tools-7c27f29b33"
+    },
+    {
+      "category_key": "microphones-accessories",
+      "category_name": "Microphones & Accessories",
+      "landing_slug": "mallflare-hub-microphones-accessories-f5b0440eba",
+      "listed_product_count": 172,
+      "monthly_search_demand": 191030,
+      "taxonomy_path": "Musical Instruments & Pro Audio > Microphones & Accessories",
+      "url": "https://mallflare.com/mallflare-hub-microphones-accessories-f5b0440eba"
+    },
+    {
+      "category_key": "oral-care",
+      "category_name": "Oral Care",
+      "landing_slug": "mallflare-hub-oral-care-0ad4182f97",
+      "listed_product_count": 165,
+      "monthly_search_demand": 626460,
+      "taxonomy_path": "Beauty & Personal Care > Oral Care",
+      "url": "https://mallflare.com/mallflare-hub-oral-care-0ad4182f97"
+    },
+    {
+      "category_key": "live-sound-stage-lighting",
+      "category_name": "Live Sound & Stage Lighting",
+      "landing_slug": "mallflare-hub-live-sound-stage-lighting-37da298cde",
+      "listed_product_count": 165,
+      "monthly_search_demand": 74680,
+      "taxonomy_path": "Musical Instruments & Pro Audio > Live Sound & Stage Lighting",
+      "url": "https://mallflare.com/mallflare-hub-live-sound-stage-lighting-37da298cde"
+    },
+    {
+      "category_key": "camping-tents-shelters",
+      "category_name": "Tents & Shelters",
+      "landing_slug": "mallflare-hub-camping-tents-shelters-a4b7d96ced",
+      "listed_product_count": 162,
+      "monthly_search_demand": 972080,
+      "taxonomy_path": "Sports & Outdoor Gear > Camping & Hiking > Tents & Shelters",
+      "url": "https://mallflare.com/mallflare-hub-camping-tents-shelters-a4b7d96ced"
+    },
+    {
+      "category_key": "home-repair",
+      "category_name": "Home Repair",
+      "landing_slug": "mallflare-hub-home-repair-0d94aaf5d9",
+      "listed_product_count": 162,
+      "monthly_search_demand": 82140,
+      "taxonomy_path": "Tools & Home Improvement > Home Repair",
+      "url": "https://mallflare.com/mallflare-hub-home-repair-0d94aaf5d9"
+    },
+    {
+      "category_key": "watering-irrigation",
+      "category_name": "Watering & Irrigation",
+      "landing_slug": "mallflare-hub-watering-irrigation-077f617f01",
+      "listed_product_count": 151,
+      "monthly_search_demand": 541110,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Watering & Irrigation",
+      "url": "https://mallflare.com/mallflare-hub-watering-irrigation-077f617f01"
+    },
+    {
+      "category_key": "home-appliances",
+      "category_name": "Home Appliances",
+      "landing_slug": "mallflare-hub-home-appliances-c995e18125",
+      "listed_product_count": 148,
+      "monthly_search_demand": 1336510,
+      "taxonomy_path": "Home & Household > Home Appliances",
+      "url": "https://mallflare.com/mallflare-hub-home-appliances-c995e18125"
+    },
+    {
+      "category_key": "automotive-lighting",
+      "category_name": "Automotive Lighting",
+      "landing_slug": "mallflare-hub-automotive-lighting-de98ee2f9e",
+      "listed_product_count": 148,
+      "monthly_search_demand": 421510,
+      "taxonomy_path": "Car Accessories > Automotive Lighting",
+      "url": "https://mallflare.com/mallflare-hub-automotive-lighting-de98ee2f9e"
+    },
+    {
+      "category_key": "residential-outdoor-power-equipment",
+      "category_name": "Residential Outdoor Power Equipment",
+      "landing_slug": "mallflare-hub-residential-outdoor-power-equipment-88d03d6e20",
+      "listed_product_count": 147,
+      "monthly_search_demand": 997580,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Residential Outdoor Power Equipment",
+      "url": "https://mallflare.com/mallflare-hub-residential-outdoor-power-equipment-88d03d6e20"
+    },
+    {
+      "category_key": "furnaces-boilers-heating-systems",
+      "category_name": "Furnaces, Boilers & Heating Systems",
+      "landing_slug": "mallflare-hub-furnaces-boilers-heating-systems-73f7f04dde",
+      "listed_product_count": 141,
+      "monthly_search_demand": 601880,
+      "taxonomy_path": "HVAC, Refrigeration & Service Equipment > Furnaces, Boilers & Heating Systems",
+      "url": "https://mallflare.com/mallflare-hub-furnaces-boilers-heating-systems-73f7f04dde"
+    },
+    {
+      "category_key": "car-electronics",
+      "category_name": "Car Electronics",
+      "landing_slug": "mallflare-hub-car-electronics-af2f2a0dcf",
+      "listed_product_count": 139,
+      "monthly_search_demand": 568090,
+      "taxonomy_path": "Car Accessories > Car Electronics",
+      "url": "https://mallflare.com/mallflare-hub-car-electronics-af2f2a0dcf"
+    },
+    {
+      "category_key": "pet-toys",
+      "category_name": "Pet Toys",
+      "landing_slug": "mallflare-hub-pet-toys-13fca15bb7",
+      "listed_product_count": 138,
+      "monthly_search_demand": 146240,
+      "taxonomy_path": "Pet Supplies > Pet Toys",
+      "url": "https://mallflare.com/mallflare-hub-pet-toys-13fca15bb7"
+    },
+    {
+      "category_key": "recovery-mobility",
+      "category_name": "Recovery & Massage",
+      "landing_slug": "mallflare-hub-recovery-mobility-4bacebe116",
+      "listed_product_count": 136,
+      "monthly_search_demand": 288770,
+      "taxonomy_path": "Sports & Outdoor Gear > Home Gym Equipment > Recovery & Massage",
+      "url": "https://mallflare.com/mallflare-hub-recovery-mobility-4bacebe116"
+    },
+    {
+      "category_key": "phone-wearable-accessories",
+      "category_name": "Mobile & Device Cases & Protection",
+      "landing_slug": "mallflare-hub-phone-wearable-accessories-0b395bc16f",
+      "listed_product_count": 126,
+      "monthly_search_demand": 707440,
+      "taxonomy_path": "Consumer Electronics > Mobile & Device Cases & Protection",
+      "url": "https://mallflare.com/mallflare-hub-phone-wearable-accessories-0b395bc16f"
+    },
+    {
+      "category_key": "art-supplies",
+      "category_name": "Art Supplies",
+      "landing_slug": "mallflare-hub-art-supplies-af18b1cf5d",
+      "listed_product_count": 126,
+      "monthly_search_demand": 283840,
+      "taxonomy_path": "Crafts & Party Supplies > Art Supplies",
+      "url": "https://mallflare.com/mallflare-hub-art-supplies-af18b1cf5d"
+    },
+    {
+      "category_key": "team-sports",
+      "category_name": "Team Sports",
+      "landing_slug": "mallflare-hub-team-sports-f87b51ba1a",
+      "listed_product_count": 126,
+      "monthly_search_demand": 224890,
+      "taxonomy_path": "Sports & Outdoor Gear > Team Sports",
+      "url": "https://mallflare.com/mallflare-hub-team-sports-f87b51ba1a"
+    },
+    {
+      "category_key": "cycling-helmets-bags-lights-accessories",
+      "category_name": "Helmets, Bags, Lights & Accessories",
+      "landing_slug": "mallflare-hub-cycling-helmets-bags-lights-accessories-8bc74e2e0e",
+      "listed_product_count": 125,
+      "monthly_search_demand": 166920,
+      "taxonomy_path": "Bicycles, E-Bikes, Components & Gear > Helmets, Bags, Lights & Accessories",
+      "url": "https://mallflare.com/mallflare-hub-cycling-helmets-bags-lights-accessories-8bc74e2e0e"
+    },
+    {
+      "category_key": "candles-home-fragrance",
+      "category_name": "Candles & Home Fragrance",
+      "landing_slug": "mallflare-hub-candles-home-fragrance-0744b4b4d7",
+      "listed_product_count": 124,
+      "monthly_search_demand": 163240,
+      "taxonomy_path": "Home & Household > Candles & Home Fragrance",
+      "url": "https://mallflare.com/mallflare-hub-candles-home-fragrance-0744b4b4d7"
+    },
+    {
+      "category_key": "educational-toys",
+      "category_name": "Educational Toys",
+      "landing_slug": "mallflare-hub-educational-toys-56b3ef6d99",
+      "listed_product_count": 123,
+      "monthly_search_demand": 186140,
+      "taxonomy_path": "Toys, Games & Hobbies > Educational Toys",
+      "url": "https://mallflare.com/mallflare-hub-educational-toys-56b3ef6d99"
+    },
+    {
+      "category_key": "personal-care-hygiene",
+      "category_name": "Personal Care & Hygiene",
+      "landing_slug": "mallflare-hub-personal-care-hygiene-e60b67c96e",
+      "listed_product_count": 118,
+      "monthly_search_demand": 132970,
+      "taxonomy_path": "Beauty & Personal Care > Personal Care & Hygiene",
+      "url": "https://mallflare.com/mallflare-hub-personal-care-hygiene-e60b67c96e"
+    },
+    {
+      "category_key": "commercial-hospitality-furniture",
+      "category_name": "Commercial & Hospitality Furniture",
+      "landing_slug": "mallflare-hub-commercial-hospitality-furniture-23e038c935",
+      "listed_product_count": 117,
+      "monthly_search_demand": 64330,
+      "taxonomy_path": "Furniture & Mattresses > Commercial & Hospitality Furniture",
+      "url": "https://mallflare.com/mallflare-hub-commercial-hospitality-furniture-23e038c935"
+    },
+    {
+      "category_key": "fidget-novelty-toys",
+      "category_name": "Fidget & Novelty Toys",
+      "landing_slug": "mallflare-hub-fidget-novelty-toys-5135ccb5b9",
+      "listed_product_count": 116,
+      "monthly_search_demand": 161770,
+      "taxonomy_path": "Toys, Games & Hobbies > Fidget & Novelty Toys",
+      "url": "https://mallflare.com/mallflare-hub-fidget-novelty-toys-5135ccb5b9"
+    },
+    {
+      "category_key": "vitamins-minerals",
+      "category_name": "Vitamins & Minerals",
+      "landing_slug": "mallflare-hub-vitamins-minerals-dd3bbea670",
+      "listed_product_count": 115,
+      "monthly_search_demand": 1819410,
+      "taxonomy_path": "Nutrition & Supplements > Vitamins & Minerals",
+      "url": "https://mallflare.com/mallflare-hub-vitamins-minerals-dd3bbea670"
+    },
+    {
+      "category_key": "office-organization",
+      "category_name": "Office Organization",
+      "landing_slug": "mallflare-hub-office-organization-fd8712f481",
+      "listed_product_count": 112,
+      "monthly_search_demand": 160630,
+      "taxonomy_path": "Office & Business > Office Organization",
+      "url": "https://mallflare.com/mallflare-hub-office-organization-fd8712f481"
+    },
+    {
+      "category_key": "percussion",
+      "category_name": "Percussion",
+      "landing_slug": "mallflare-hub-percussion-f16adb0cad",
+      "listed_product_count": 111,
+      "monthly_search_demand": 498670,
+      "taxonomy_path": "Musical Instruments & Pro Audio > Percussion",
+      "url": "https://mallflare.com/mallflare-hub-percussion-f16adb0cad"
+    },
+    {
+      "category_key": "womens-bags",
+      "category_name": "Women's Bags",
+      "landing_slug": "mallflare-hub-womens-bags-75184a3bb5",
+      "listed_product_count": 109,
+      "monthly_search_demand": 656270,
+      "taxonomy_path": "Fashion, Bags & Luggage > Women's Bags",
+      "url": "https://mallflare.com/mallflare-hub-womens-bags-75184a3bb5"
+    },
+    {
+      "category_key": "woodworking-shop-tools",
+      "category_name": "Workbenches & Shop Equipment",
+      "landing_slug": "mallflare-hub-woodworking-shop-tools-52c98414de",
+      "listed_product_count": 107,
+      "monthly_search_demand": 74520,
+      "taxonomy_path": "Tools & Home Improvement > Woodworking Tools > Workbenches & Shop Equipment",
+      "url": "https://mallflare.com/mallflare-hub-woodworking-shop-tools-52c98414de"
+    },
+    {
+      "category_key": "painting-finishing-supplies",
+      "category_name": "Painting & Finishing Supplies",
+      "landing_slug": "mallflare-hub-painting-finishing-supplies-9271cf014e",
+      "listed_product_count": 104,
+      "monthly_search_demand": 106550,
+      "taxonomy_path": "Tools & Home Improvement > Painting & Finishing Supplies",
+      "url": "https://mallflare.com/mallflare-hub-painting-finishing-supplies-9271cf014e"
+    },
+    {
+      "category_key": "heavy-equipment-engines-undercarriage-parts",
+      "category_name": "Engines, Undercarriage & Replacement Parts",
+      "landing_slug": "mallflare-hub-heavy-equipment-engines-undercarriage-parts-26f73ced21",
+      "listed_product_count": 104,
+      "monthly_search_demand": 15750,
+      "taxonomy_path": "Worksite & Heavy Equipment > Engines, Undercarriage & Replacement Parts",
+      "url": "https://mallflare.com/mallflare-hub-heavy-equipment-engines-undercarriage-parts-26f73ced21"
+    },
+    {
+      "category_key": "shoes-sneakers",
+      "category_name": "Shoes & Sneakers",
+      "landing_slug": "mallflare-hub-shoes-sneakers-a52caab2f8",
+      "listed_product_count": 102,
+      "monthly_search_demand": 407130,
+      "taxonomy_path": "Fashion, Bags & Luggage > Shoes & Sneakers",
+      "url": "https://mallflare.com/mallflare-hub-shoes-sneakers-a52caab2f8"
+    },
+    {
+      "category_key": "fridges-water-cooking",
+      "category_name": "Camp Kitchen & Stoves",
+      "landing_slug": "mallflare-hub-fridges-water-cooking-187845f3d3",
+      "listed_product_count": 99,
+      "monthly_search_demand": 314540,
+      "taxonomy_path": "Sports & Outdoor Gear > Camping & Hiking > Camp Kitchen & Stoves",
+      "url": "https://mallflare.com/mallflare-hub-fridges-water-cooking-187845f3d3"
+    },
+    {
+      "category_key": "pressure-washers-vacuums",
+      "category_name": "Detailing Washers & Vacuums",
+      "landing_slug": "mallflare-hub-pressure-washers-vacuums-2cc833b665",
+      "listed_product_count": 97,
+      "monthly_search_demand": 183110,
+      "taxonomy_path": "Car Accessories > Car Care > Detailing Washers & Vacuums",
+      "url": "https://mallflare.com/mallflare-hub-pressure-washers-vacuums-2cc833b665"
+    },
+    {
+      "category_key": "barbells-plates-dumbbells",
+      "category_name": "Barbells, Plates & Dumbbells",
+      "landing_slug": "mallflare-hub-barbells-plates-dumbbells-bb74e13c5c",
+      "listed_product_count": 96,
+      "monthly_search_demand": 86000,
+      "taxonomy_path": "Sports & Outdoor Gear > Home Gym Equipment > Barbells, Plates & Dumbbells",
+      "url": "https://mallflare.com/mallflare-hub-barbells-plates-dumbbells-bb74e13c5c"
+    },
+    {
+      "category_key": "camping-hiking",
+      "category_name": "Camping & Hiking",
+      "landing_slug": "mallflare-hub-camping-hiking-cc12886089",
+      "listed_product_count": 95,
+      "monthly_search_demand": 2166890,
+      "taxonomy_path": "Sports & Outdoor Gear > Camping & Hiking",
+      "url": "https://mallflare.com/mallflare-hub-camping-hiking-cc12886089"
+    },
+    {
+      "category_key": "rings-earrings",
+      "category_name": "Rings & Earrings",
+      "landing_slug": "mallflare-hub-rings-earrings-6b249978ba",
+      "listed_product_count": 95,
+      "monthly_search_demand": 1505550,
+      "taxonomy_path": "Jewelry & Watches > Rings & Earrings",
+      "url": "https://mallflare.com/mallflare-hub-rings-earrings-6b249978ba"
+    },
+    {
+      "category_key": "kids-baby-clothing",
+      "category_name": "Kids' & Baby Clothing",
+      "landing_slug": "mallflare-hub-kids-baby-clothing-04dda0160c",
+      "listed_product_count": 94,
+      "monthly_search_demand": 656990,
+      "taxonomy_path": "Fashion, Bags & Luggage > Kids' & Baby Clothing",
+      "url": "https://mallflare.com/mallflare-hub-kids-baby-clothing-04dda0160c"
+    },
+    {
+      "category_key": "cardio-machines",
+      "category_name": "Cardio Machines",
+      "landing_slug": "mallflare-hub-cardio-machines-7bdadc18b3",
+      "listed_product_count": 93,
+      "monthly_search_demand": 653140,
+      "taxonomy_path": "Sports & Outdoor Gear > Home Gym Equipment > Cardio Machines",
+      "url": "https://mallflare.com/mallflare-hub-cardio-machines-7bdadc18b3"
+    },
+    {
+      "category_key": "doors-windows-architectural-hardware",
+      "category_name": "Doors, Windows & Architectural Hardware",
+      "landing_slug": "mallflare-hub-doors-windows-architectural-hardware-d0da2904e4",
+      "listed_product_count": 91,
+      "monthly_search_demand": 699560,
+      "taxonomy_path": "Building Materials, Products & Prefab Systems > Doors, Windows & Architectural Hardware",
+      "url": "https://mallflare.com/mallflare-hub-doors-windows-architectural-hardware-d0da2904e4"
+    },
+    {
+      "category_key": "coatings-sealants-construction-adhesives",
+      "category_name": "Coatings, Sealants & Construction Adhesives",
+      "landing_slug": "mallflare-hub-coatings-sealants-construction-adhesives-28b46f9b5e",
+      "listed_product_count": 90,
+      "monthly_search_demand": 772250,
+      "taxonomy_path": "Building Materials, Products & Prefab Systems > Coatings, Sealants & Construction Adhesives",
+      "url": "https://mallflare.com/mallflare-hub-coatings-sealants-construction-adhesives-28b46f9b5e"
+    },
+    {
+      "category_key": "brass-woodwind-strings",
+      "category_name": "Brass, Woodwind & Strings",
+      "landing_slug": "mallflare-hub-brass-woodwind-strings-428954198e",
+      "listed_product_count": 88,
+      "monthly_search_demand": 752940,
+      "taxonomy_path": "Musical Instruments & Pro Audio > Brass, Woodwind & Strings",
+      "url": "https://mallflare.com/mallflare-hub-brass-woodwind-strings-428954198e"
+    },
+    {
+      "category_key": "baby-toys-activity-gear",
+      "category_name": "Baby Toys & Activity Gear",
+      "landing_slug": "mallflare-hub-baby-toys-activity-gear-aadedbe9c6",
+      "listed_product_count": 87,
+      "monthly_search_demand": 551020,
+      "taxonomy_path": "Baby Gear > Baby Toys & Activity Gear",
+      "url": "https://mallflare.com/mallflare-hub-baby-toys-activity-gear-aadedbe9c6"
+    },
+    {
+      "category_key": "architectural-metal-glass-railings",
+      "category_name": "Architectural Metal, Glass & Railings",
+      "landing_slug": "mallflare-hub-architectural-metal-glass-railings-abdab0a5ac",
+      "listed_product_count": 87,
+      "monthly_search_demand": 267250,
+      "taxonomy_path": "Building Materials, Products & Prefab Systems > Architectural Metal, Glass & Railings",
+      "url": "https://mallflare.com/mallflare-hub-architectural-metal-glass-railings-abdab0a5ac"
+    },
+    {
+      "category_key": "air-conditioners-heat-pumps",
+      "category_name": "Air Conditioners & Heat Pumps",
+      "landing_slug": "mallflare-hub-air-conditioners-heat-pumps-fbf6c33eb9",
+      "listed_product_count": 81,
+      "monthly_search_demand": 1978180,
+      "taxonomy_path": "HVAC, Refrigeration & Service Equipment > Air Conditioners & Heat Pumps",
+      "url": "https://mallflare.com/mallflare-hub-air-conditioners-heat-pumps-fbf6c33eb9"
+    },
+    {
+      "category_key": "home-security",
+      "category_name": "Home Security",
+      "landing_slug": "mallflare-hub-home-security-6741e6dfc3",
+      "listed_product_count": 81,
+      "monthly_search_demand": 425350,
+      "taxonomy_path": "Home & Household > Home Security",
+      "url": "https://mallflare.com/mallflare-hub-home-security-6741e6dfc3"
+    },
+    {
+      "category_key": "mattresses-toppers-bed-bases",
+      "category_name": "Mattresses, Toppers & Bed Bases",
+      "landing_slug": "mallflare-hub-mattresses-toppers-bed-bases-b4b4781695",
+      "listed_product_count": 78,
+      "monthly_search_demand": 594740,
+      "taxonomy_path": "Furniture & Mattresses > Mattresses, Toppers & Bed Bases",
+      "url": "https://mallflare.com/mallflare-hub-mattresses-toppers-bed-bases-b4b4781695"
+    },
+    {
+      "category_key": "mens-grooming-shaving",
+      "category_name": "Men's Grooming & Shaving",
+      "landing_slug": "mallflare-hub-mens-grooming-shaving-cc69dc6d02",
+      "listed_product_count": 78,
+      "monthly_search_demand": 394650,
+      "taxonomy_path": "Beauty & Personal Care > Men's Grooming & Shaving",
+      "url": "https://mallflare.com/mallflare-hub-mens-grooming-shaving-cc69dc6d02"
+    },
+    {
+      "category_key": "building-toys",
+      "category_name": "Building Toys",
+      "landing_slug": "mallflare-hub-building-toys-93f8db3a62",
+      "listed_product_count": 77,
+      "monthly_search_demand": 498630,
+      "taxonomy_path": "Toys, Games & Hobbies > Building Toys",
+      "url": "https://mallflare.com/mallflare-hub-building-toys-93f8db3a62"
+    },
+    {
+      "category_key": "compact-chargers-adapters",
+      "category_name": "Chargers, Power Banks & Adapters",
+      "landing_slug": "mallflare-hub-compact-chargers-adapters-0372e756e2",
+      "listed_product_count": 75,
+      "monthly_search_demand": 704840,
+      "taxonomy_path": "Consumer Electronics > Mobile & Device Cases & Protection > Chargers, Power Banks & Adapters",
+      "url": "https://mallflare.com/mallflare-hub-compact-chargers-adapters-0372e756e2"
+    },
+    {
+      "category_key": "rc-cars-crawlers",
+      "category_name": "RC Cars & Crawlers",
+      "landing_slug": "mallflare-hub-rc-cars-crawlers-58e9c5efb0",
+      "listed_product_count": 74,
+      "monthly_search_demand": 893430,
+      "taxonomy_path": "Toys, Games & Hobbies > RC Toys > RC Cars & Crawlers",
+      "url": "https://mallflare.com/mallflare-hub-rc-cars-crawlers-58e9c5efb0"
+    },
+    {
+      "category_key": "wallets-belts",
+      "category_name": "Wallets & Belts",
+      "landing_slug": "mallflare-hub-wallets-belts-9c072859eb",
+      "listed_product_count": 73,
+      "monthly_search_demand": 654900,
+      "taxonomy_path": "Fashion, Bags & Luggage > Wallets & Belts",
+      "url": "https://mallflare.com/mallflare-hub-wallets-belts-9c072859eb"
+    },
+    {
+      "category_key": "interior-storage",
+      "category_name": "Interior Storage",
+      "landing_slug": "mallflare-hub-interior-storage-5f9b289083",
+      "listed_product_count": 73,
+      "monthly_search_demand": 66870,
+      "taxonomy_path": "Car Accessories > Interior Storage",
+      "url": "https://mallflare.com/mallflare-hub-interior-storage-5f9b289083"
+    },
+    {
+      "category_key": "commercial-refrigeration-ice",
+      "category_name": "Commercial Refrigeration & Ice",
+      "landing_slug": "mallflare-hub-commercial-refrigeration-ice-f23328e7f6",
+      "listed_product_count": 72,
+      "monthly_search_demand": 264950,
+      "taxonomy_path": "Commercial Kitchens & Foodservice Equipment > Commercial Refrigeration & Ice",
+      "url": "https://mallflare.com/mallflare-hub-commercial-refrigeration-ice-f23328e7f6"
+    },
+    {
+      "category_key": "powersports-maintenance-shop-equipment",
+      "category_name": "Maintenance Tools & Shop Equipment",
+      "landing_slug": "mallflare-hub-powersports-maintenance-shop-equipment-06f0ead0d2",
+      "listed_product_count": 71,
+      "monthly_search_demand": 200760,
+      "taxonomy_path": "Motorcycles, ATVs, UTVs & Powersports > Maintenance Tools & Shop Equipment",
+      "url": "https://mallflare.com/mallflare-hub-powersports-maintenance-shop-equipment-06f0ead0d2"
+    },
+    {
+      "category_key": "fencing-eggs",
+      "category_name": "Chicken Fencing & Egg Handling",
+      "landing_slug": "mallflare-hub-fencing-eggs-a2fc13798f",
+      "listed_product_count": 69,
+      "monthly_search_demand": 146180,
+      "taxonomy_path": "Garden, Yard & Outdoor Living > Backyard Chicken > Chicken Fencing & Egg Handling",
+      "url": "https://mallflare.com/mallflare-hub-fencing-eggs-a2fc13798f"
+    },
+    {
+      "category_key": "heavy-equipment-attachments-work-tools",
+      "category_name": "Attachments & Work Tools",
+      "landing_slug": "mallflare-hub-heavy-equipment-attachments-work-tools-7ffb310478",
+      "listed_product_count": 69,
+      "monthly_search_demand": 48870,
+      "taxonomy_path": "Worksite & Heavy Equipment > Attachments & Work Tools",
+      "url": "https://mallflare.com/mallflare-hub-heavy-equipment-attachments-work-tools-7ffb310478"
+    },
+    {
+      "category_key": "welding-soldering-equipment",
+      "category_name": "Welding & Soldering Equipment",
+      "landing_slug": "mallflare-hub-welding-soldering-equipment-c7937ece32",
+      "listed_product_count": 68,
+      "monthly_search_demand": 491720,
+      "taxonomy_path": "Industrial Machinery & Manufacturing > Welding & Soldering Equipment",
+      "url": "https://mallflare.com/mallflare-hub-welding-soldering-equipment-c7937ece32"
+    },
+    {
+      "category_key": "flooring-tile-stone",
+      "category_name": "Flooring, Tile & Stone",
+      "landing_slug": "mallflare-hub-flooring-tile-stone-3ed480fe45",
+      "listed_product_count": 67,
+      "monthly_search_demand": 1007400,
+      "taxonomy_path": "Building Materials, Products & Prefab Systems > Flooring, Tile & Stone",
+      "url": "https://mallflare.com/mallflare-hub-flooring-tile-stone-3ed480fe45"
+    },
+    {
+      "category_key": "hunting-prospecting-detecting",
+      "category_name": "Hunting, Prospecting & Metal Detecting",
+      "landing_slug": "mallflare-hub-hunting-prospecting-detecting-2232ccccf9",
+      "listed_product_count": 67,
+      "monthly_search_demand": 620020,
+      "taxonomy_path": "Sports & Outdoor Gear > Hunting, Prospecting & Metal Detecting",
+      "url": "https://mallflare.com/mallflare-hub-hunting-prospecting-detecting-2232ccccf9"
+    },
+    {
+      "category_key": "farm-equipment-parts",
+      "category_name": "Farm Equipment Parts",
+      "landing_slug": "mallflare-hub-farm-equipment-parts-a802691f0e",
+      "listed_product_count": 67,
+      "monthly_search_demand": 31590,
+      "taxonomy_path": "Farm & Forestry Equipment > Farm Equipment Parts",
+      "url": "https://mallflare.com/mallflare-hub-farm-equipment-parts-a802691f0e"
+    },
+    {
+      "category_key": "computers-peripherals",
+      "category_name": "Computers & Peripherals",
+      "landing_slug": "mallflare-hub-computers-peripherals-5580e979c4",
+      "listed_product_count": 66,
+      "monthly_search_demand": 2928450,
+      "taxonomy_path": "Consumer Electronics > Computers & Peripherals",
+      "url": "https://mallflare.com/mallflare-hub-computers-peripherals-5580e979c4"
+    },
+    {
+      "category_key": "flashlights-headlamps",
+      "category_name": "Flashlights & Headlamps",
+      "landing_slug": "mallflare-hub-flashlights-headlamps-057707f1c6",
+      "listed_product_count": 66,
+      "monthly_search_demand": 138370,
+      "taxonomy_path": "Tools & Home Improvement > Flashlights & Headlamps",
+      "url": "https://mallflare.com/mallflare-hub-flashlights-headlamps-057707f1c6"
+    },
+    {
+      "category_key": "riding-gear-helmets",
+      "category_name": "Riding Gear & Helmets",
+      "landing_slug": "mallflare-hub-riding-gear-helmets-8c48526491",
+      "listed_product_count": 65,
+      "monthly_search_demand": 479050,
+      "taxonomy_path": "Motorcycles, ATVs, UTVs & Powersports > Riding Gear & Helmets",
+      "url": "https://mallflare.com/mallflare-hub-riding-gear-helmets-8c48526491"
+    },
+    {
+      "category_key": "furniture-parts-hardware",
+      "category_name": "Furniture Parts & Hardware",
+      "landing_slug": "mallflare-hub-furniture-parts-hardware-14f226661f",
+      "listed_product_count": 64,
+      "monthly_search_demand": 306720,
+      "taxonomy_path": "Furniture & Mattresses > Furniture Parts & Hardware",
+      "url": "https://mallflare.com/mallflare-hub-furniture-parts-hardware-14f226661f"
+    },
+    {
+      "category_key": "deck-hardware-seating-covers",
+      "category_name": "Deck Hardware, Seating & Covers",
+      "landing_slug": "mallflare-hub-deck-hardware-seating-covers-18888a5f35",
+      "listed_product_count": 63,
+      "monthly_search_demand": 230960,
+      "taxonomy_path": "Boats, Marine Systems & Equipment > Deck Hardware, Seating & Covers",
+      "url": "https://mallflare.com/mallflare-hub-deck-hardware-seating-covers-18888a5f35"
+    },
+    {
+      "category_key": "fall-thanksgiving-decorations",
+      "category_name": "Fall & Thanksgiving Decorations",
+      "landing_slug": "mallflare-hub-fall-thanksgiving-decorations-401d68b505",
+      "listed_product_count": 63,
+      "monthly_search_demand": 87880,
+      "taxonomy_path": "Crafts & Party Supplies > Fall & Thanksgiving Decorations",
+      "url": "https://mallflare.com/mallflare-hub-fall-thanksgiving-decorations-401d68b505"
+    },
+    {
+      "category_key": "craft-cutting-embroidery-heat-press-machines",
+      "category_name": "Craft Cutting, Embroidery & Heat Press Machines",
+      "landing_slug": "mallflare-hub-craft-cutting-embroidery-heat-press-machines-d6b023ea38",
+      "listed_product_count": 62,
+      "monthly_search_demand": 692160,
+      "taxonomy_path": "Crafts & Party Supplies > Craft Cutting, Embroidery & Heat Press Machines",
+      "url": "https://mallflare.com/mallflare-hub-craft-cutting-embroidery-heat-press-machines-d6b023ea38"
+    },
+    {
+      "category_key": "racks-benches-platforms",
+      "category_name": "Power Racks, Benches & Platforms",
+      "landing_slug": "mallflare-hub-racks-benches-platforms-9190c0ec39",
+      "listed_product_count": 62,
+      "monthly_search_demand": 195090,
+      "taxonomy_path": "Sports & Outdoor Gear > Home Gym Equipment > Power Racks, Benches & Platforms",
+      "url": "https://mallflare.com/mallflare-hub-racks-benches-platforms-9190c0ec39"
+    },
+    {
+      "category_key": "pet-collars-harnesses-leashes",
+      "category_name": "Pet Collars, Harnesses & Leashes",
+      "landing_slug": "mallflare-hub-pet-collars-harnesses-leashes-554969c419",
+      "listed_product_count": 62,
+      "monthly_search_demand": 168340,
+      "taxonomy_path": "Pet Supplies > Pet Collars, Harnesses & Leashes",
+      "url": "https://mallflare.com/mallflare-hub-pet-collars-harnesses-leashes-554969c419"
+    },
+    {
+      "category_key": "industrial-pumps-flow-control",
+      "category_name": "Industrial Pumps & Flow Control",
+      "landing_slug": "mallflare-hub-industrial-pumps-flow-control-51810b47a9",
+      "listed_product_count": 60,
+      "monthly_search_demand": 942040,
+      "taxonomy_path": "Industrial MRO & Facility Supplies > Industrial Pumps & Flow Control",
+      "url": "https://mallflare.com/mallflare-hub-industrial-pumps-flow-control-51810b47a9"
+    },
+    {
+      "category_key": "hair-removal-care",
+      "category_name": "Hair Removal Care",
+      "landing_slug": "mallflare-hub-hair-removal-care-2c18f72afc",
+      "listed_product_count": 59,
+      "monthly_search_demand": 728600,
+      "taxonomy_path": "Beauty & Personal Care > Hair Removal Care",
+      "url": "https://mallflare.com/mallflare-hub-hair-removal-care-2c18f72afc"
+    },
+    {
+      "category_key": "beauty-devices",
+      "category_name": "Beauty Devices",
+      "landing_slug": "mallflare-hub-beauty-devices-d867a13135",
+      "listed_product_count": 59,
+      "monthly_search_demand": 345970,
+      "taxonomy_path": "Beauty & Personal Care > Beauty Devices",
+      "url": "https://mallflare.com/mallflare-hub-beauty-devices-d867a13135"
+    },
+    {
+      "category_key": "hydraulics-pneumatics",
+      "category_name": "Hydraulics & Pneumatics",
+      "landing_slug": "mallflare-hub-hydraulics-pneumatics-93e026fefe",
+      "listed_product_count": 59,
+      "monthly_search_demand": 141460,
+      "taxonomy_path": "Industrial MRO & Facility Supplies > Hydraulics & Pneumatics",
+      "url": "https://mallflare.com/mallflare-hub-hydraulics-pneumatics-93e026fefe"
+    },
+    {
+      "category_key": "jewelry-sets",
+      "category_name": "Jewelry Sets",
+      "landing_slug": "mallflare-hub-jewelry-sets-6c48ae752e",
+      "listed_product_count": 58,
+      "monthly_search_demand": 85310,
+      "taxonomy_path": "Jewelry & Watches > Jewelry Sets",
+      "url": "https://mallflare.com/mallflare-hub-jewelry-sets-6c48ae752e"
+    },
+    {
+      "category_key": "water-testing-treatment",
+      "category_name": "Aquarium Water Testing & Treatment",
+      "landing_slug": "mallflare-hub-water-testing-treatment-7627932abc",
+      "listed_product_count": 58,
+      "monthly_search_demand": 20510,
+      "taxonomy_path": "Pet Supplies > Aquarium & Fish Supplies > Aquarium Water Testing & Treatment",
+      "url": "https://mallflare.com/mallflare-hub-water-testing-treatment-7627932abc"
+    },
+    {
+      "category_key": "bmx-kids-specialty-bikes",
+      "category_name": "BMX, Kids' & Specialty Bikes",
+      "landing_slug": "mallflare-hub-bmx-kids-specialty-bikes-77ce0c5524",
+      "listed_product_count": 57,
+      "monthly_search_demand": 705320,
+      "taxonomy_path": "Bicycles, E-Bikes, Components & Gear > BMX, Kids' & Specialty Bikes",
+      "url": "https://mallflare.com/mallflare-hub-bmx-kids-specialty-bikes-77ce0c5524"
+    },
+    {
+      "category_key": "hvac-fans-blowers-air-movement",
+      "category_name": "Fans, Blowers & Air Movement",
+      "landing_slug": "mallflare-hub-hvac-fans-blowers-air-movement-a0b714ba5f",
+      "listed_product_count": 56,
+      "monthly_search_demand": 332070,
+      "taxonomy_path": "HVAC, Refrigeration & Service Equipment > Fans, Blowers & Air Movement",
+      "url": "https://mallflare.com/mallflare-hub-hvac-fans-blowers-air-movement-a0b714ba5f"
+    },
+    {
+      "category_key": "powersports-tires-brakes-suspension",
+      "category_name": "Tires, Wheels, Brakes & Suspension",
+      "landing_slug": "mallflare-hub-powersports-tires-brakes-suspension-84ab123f3e",
+      "listed_product_count": 56,
+      "monthly_search_demand": 228530,
+      "taxonomy_path": "Motorcycles, ATVs, UTVs & Powersports > Tires, Wheels, Brakes & Suspension",
+      "url": "https://mallflare.com/mallflare-hub-powersports-tires-brakes-suspension-84ab123f3e"
+    },
+    {
+      "category_key": "pallet-jacks-stackers-warehouse-vehicles",
+      "category_name": "Pallet Jacks, Stackers & Warehouse Vehicles",
+      "landing_slug": "mallflare-hub-pallet-jacks-stackers-warehouse-vehicles-7fc516fe8f",
+      "listed_product_count": 56,
+      "monthly_search_demand": 160820,
+      "taxonomy_path": "Worksite & Heavy Equipment > Pallet Jacks, Stackers & Warehouse Vehicles",
+      "url": "https://mallflare.com/mallflare-hub-pallet-jacks-stackers-warehouse-vehicles-7fc516fe8f"
+    },
+    {
+      "category_key": "livestock-feed-equipment",
+      "category_name": "Livestock & Feed Equipment",
+      "landing_slug": "mallflare-hub-livestock-feed-equipment-025efd361b",
+      "listed_product_count": 55,
+      "monthly_search_demand": 439200,
+      "taxonomy_path": "Farm & Forestry Equipment > Livestock & Feed Equipment",
+      "url": "https://mallflare.com/mallflare-hub-livestock-feed-equipment-025efd361b"
+    },
+    {
+      "category_key": "reptile-enclosures",
+      "category_name": "Reptile Enclosures & Terrariums",
+      "landing_slug": "mallflare-hub-reptile-enclosures-c7d44a7784",
+      "listed_product_count": 55,
+      "monthly_search_demand": 87600,
+      "taxonomy_path": "Pet Supplies > Reptile Supplies > Reptile Enclosures & Terrariums",
+      "url": "https://mallflare.com/mallflare-hub-reptile-enclosures-c7d44a7784"
+    },
+    {
+      "category_key": "hobby-model-kits",
+      "category_name": "Hobby Model Kits",
+      "landing_slug": "mallflare-hub-hobby-model-kits-ddc3cbbd71",
+      "listed_product_count": 54,
+      "monthly_search_demand": 212650,
+      "taxonomy_path": "Toys, Games & Hobbies > Hobby Model Kits",
+      "url": "https://mallflare.com/mallflare-hub-hobby-model-kits-ddc3cbbd71"
+    },
+    {
+      "category_key": "smartphones-wearables",
+      "category_name": "Smartphones",
+      "landing_slug": "mallflare-hub-smartphones-wearables-f5eea089ab",
+      "listed_product_count": 53,
+      "monthly_search_demand": 3194160,
+      "taxonomy_path": "Consumer Electronics > Smartphones",
+      "url": "https://mallflare.com/mallflare-hub-smartphones-wearables-f5eea089ab"
+    },
+    {
+      "category_key": "mountain-trail-bikes",
+      "category_name": "Mountain & Trail Bikes",
+      "landing_slug": "mallflare-hub-mountain-trail-bikes-006929f6cf",
+      "listed_product_count": 53,
+      "monthly_search_demand": 560860,
+      "taxonomy_path": "Bicycles, E-Bikes, Components & Gear > Mountain & Trail Bikes",
+      "url": "https://mallflare.com/mallflare-hub-mountain-trail-bikes-006929f6cf"
+    },
+    {
+      "category_key": "game-tables-arcade",
+      "category_name": "Game Tables & Arcade Games",
+      "landing_slug": "mallflare-hub-game-tables-arcade-01c2451744",
+      "listed_product_count": 51,
+      "monthly_search_demand": 1184310,
+      "taxonomy_path": "Toys, Games & Hobbies > Game Tables & Arcade Games",
+      "url": "https://mallflare.com/mallflare-hub-game-tables-arcade-01c2451744"
+    },
+    {
+      "category_key": "rc-boats-aircraft",
+      "category_name": "RC Boats & Aircraft",
+      "landing_slug": "mallflare-hub-rc-boats-aircraft-1eb3549271",
+      "listed_product_count": 51,
+      "monthly_search_demand": 468380,
+      "taxonomy_path": "Toys, Games & Hobbies > RC Toys > RC Boats & Aircraft",
+      "url": "https://mallflare.com/mallflare-hub-rc-boats-aircraft-1eb3549271"
+    },
+    {
+      "category_key": "food-preparation-processing",
+      "category_name": "Food Preparation & Processing",
+      "landing_slug": "mallflare-hub-food-preparation-processing-ee2c122c6d",
+      "listed_product_count": 51,
+      "monthly_search_demand": 218240,
+      "taxonomy_path": "Commercial Kitchens & Foodservice Equipment > Food Preparation & Processing",
+      "url": "https://mallflare.com/mallflare-hub-food-preparation-processing-ee2c122c6d"
+    },
+    {
+      "category_key": "pet-apparel-accessories",
+      "category_name": "Pet Apparel & Accessories",
+      "landing_slug": "mallflare-hub-pet-apparel-accessories-f51609a690",
+      "listed_product_count": 51,
+      "monthly_search_demand": 183510,
+      "taxonomy_path": "Pet Supplies > Pet Apparel & Accessories",
+      "url": "https://mallflare.com/mallflare-hub-pet-apparel-accessories-f51609a690"
+    },
+    {
+      "category_key": "foodservice-worktables-sinks-shelving",
+      "category_name": "Worktables, Sinks, Shelving & Storage",
+      "landing_slug": "mallflare-hub-foodservice-worktables-sinks-shelving-e016792d65",
+      "listed_product_count": 51,
+      "monthly_search_demand": 84530,
+      "taxonomy_path": "Commercial Kitchens & Foodservice Equipment > Worktables, Sinks, Shelving & Storage",
+      "url": "https://mallflare.com/mallflare-hub-foodservice-worktables-sinks-shelving-e016792d65"
+    },
+    {
+      "category_key": "strollers-car-seats",
+      "category_name": "Strollers & Car Seats",
+      "landing_slug": "mallflare-hub-strollers-car-seats-a1b9db2f26",
+      "listed_product_count": 50,
+      "monthly_search_demand": 1214880,
+      "taxonomy_path": "Baby Gear > Strollers & Car Seats",
+      "url": "https://mallflare.com/mallflare-hub-strollers-car-seats-a1b9db2f26"
+    },
+    {
+      "category_key": "automotive-diagnostic-tools",
+      "category_name": "Automotive Diagnostic Tools",
+      "landing_slug": "mallflare-hub-automotive-diagnostic-tools-067ec080e7",
+      "listed_product_count": 50,
+      "monthly_search_demand": 921790,
+      "taxonomy_path": "Car Accessories > Automotive Diagnostic Tools",
+      "url": "https://mallflare.com/mallflare-hub-automotive-diagnostic-tools-067ec080e7"
+    },
+    {
+      "category_key": "drones-consumer-robotics",
+      "category_name": "Drones & Consumer Robotics",
+      "landing_slug": "mallflare-hub-drones-consumer-robotics-da4f3896fa",
+      "listed_product_count": 50,
+      "monthly_search_demand": 750660,
+      "taxonomy_path": "Consumer Electronics > Drones & Consumer Robotics",
+      "url": "https://mallflare.com/mallflare-hub-drones-consumer-robotics-da4f3896fa"
+    },
+    {
+      "category_key": "car-power",
+      "category_name": "Car Power",
+      "landing_slug": "mallflare-hub-car-power-b69032274c",
+      "listed_product_count": 50,
+      "monthly_search_demand": 444110,
+      "taxonomy_path": "Car Accessories > Car Power",
+      "url": "https://mallflare.com/mallflare-hub-car-power-b69032274c"
+    },
+    {
+      "category_key": "boat-trailer-launching",
+      "category_name": "Boat Trailer Parts & Launching",
+      "landing_slug": "mallflare-hub-boat-trailer-launching-7bedf6cc99",
+      "listed_product_count": 50,
+      "monthly_search_demand": 253920,
+      "taxonomy_path": "Boats, Marine Systems & Equipment > Boat Trailer Parts & Launching",
+      "url": "https://mallflare.com/mallflare-hub-boat-trailer-launching-7bedf6cc99"
+    },
+    {
+      "category_key": "sports-protection",
+      "category_name": "Sports Protection",
+      "landing_slug": "mallflare-hub-sports-protection-fc96c8d676",
+      "listed_product_count": 50,
+      "monthly_search_demand": 193520,
+      "taxonomy_path": "Sports & Outdoor Gear > Sports Protection",
+      "url": "https://mallflare.com/mallflare-hub-sports-protection-fc96c8d676"
+    },
+    {
+      "category_key": "presser-feet-notions",
+      "category_name": "Presser Feet, Notions & Threading",
+      "landing_slug": "mallflare-hub-presser-feet-notions-a43f4e34d8",
+      "listed_product_count": 48,
+      "monthly_search_demand": 224060,
+      "taxonomy_path": "Crafts & Party Supplies > Sewing, Knitting & Needlecraft > Presser Feet, Notions & Threading",
+      "url": "https://mallflare.com/mallflare-hub-presser-feet-notions-a43f4e34d8"
+    },
+    {
+      "category_key": "commercial-cooking-equipment",
+      "category_name": "Commercial Cooking Equipment",
+      "landing_slug": "mallflare-hub-commercial-cooking-equipment-1ae449b5f3",
+      "listed_product_count": 48,
+      "monthly_search_demand": 119580,
+      "taxonomy_path": "Commercial Kitchens & Foodservice Equipment > Commercial Cooking Equipment",
+      "url": "https://mallflare.com/mallflare-hub-commercial-cooking-equipment-1ae449b5f3"
+    },
+    {
+      "category_key": "meeting-presentation-equipment",
+      "category_name": "Meeting & Presentation Equipment",
+      "landing_slug": "mallflare-hub-meeting-presentation-equipment-6fd950b002",
+      "listed_product_count": 48,
+      "monthly_search_demand": 108280,
+      "taxonomy_path": "Office & Business > Meeting & Presentation Equipment",
+      "url": "https://mallflare.com/mallflare-hub-meeting-presentation-equipment-6fd950b002"
+    },
+    {
+      "category_key": "home-ranges-ovens-cooktops",
+      "category_name": "Home Ranges, Ovens & Cooktops",
+      "landing_slug": "mallflare-hub-home-ranges-ovens-cooktops-dc1a8cdfe3",
+      "listed_product_count": 47,
+      "monthly_search_demand": 725170,
+      "taxonomy_path": "Kitchen Gear > Home Ranges, Ovens & Cooktops",
+      "url": "https://mallflare.com/mallflare-hub-home-ranges-ovens-cooktops-dc1a8cdfe3"
+    },
+    {
+      "category_key": "home-refrigerators-freezers-wine-coolers",
+      "category_name": "Home Refrigerators, Freezers & Wine Coolers",
+      "landing_slug": "mallflare-hub-home-refrigerators-freezers-wine-coolers-fb2d854ee2",
+      "listed_product_count": 47,
+      "monthly_search_demand": 709950,
+      "taxonomy_path": "Kitchen Gear > Home Refrigerators, Freezers & Wine Coolers",
+      "url": "https://mallflare.com/mallflare-hub-home-refrigerators-freezers-wine-coolers-fb2d854ee2"
+    },
+    {
+      "category_key": "sleeping-bags-pads",
+      "category_name": "Sleeping Bags, Pads & Cots",
+      "landing_slug": "mallflare-hub-sleeping-bags-pads-2eff273a79",
+      "listed_product_count": 47,
+      "monthly_search_demand": 252160,
+      "taxonomy_path": "Sports & Outdoor Gear > Camping & Hiking > Sleeping Bags, Pads & Cots",
+      "url": "https://mallflare.com/mallflare-hub-sleeping-bags-pads-2eff273a79"
+    },
+    {
+      "category_key": "tractor-implements",
+      "category_name": "Tractor Implements",
+      "landing_slug": "mallflare-hub-tractor-implements-ee72349912",
+      "listed_product_count": 47,
+      "monthly_search_demand": 202570,
+      "taxonomy_path": "Farm & Forestry Equipment > Tractor Implements",
+      "url": "https://mallflare.com/mallflare-hub-tractor-implements-ee72349912"
+    },
+    {
+      "category_key": "toiletry-laundry-security",
+      "category_name": "Travel Toiletry, Laundry & Security",
+      "landing_slug": "mallflare-hub-toiletry-laundry-security-29bce16133",
+      "listed_product_count": 47,
+      "monthly_search_demand": 191360,
+      "taxonomy_path": "Fashion, Bags & Luggage > Travel Luggage > Travel Toiletry, Laundry & Security",
+      "url": "https://mallflare.com/mallflare-hub-toiletry-laundry-security-29bce16133"
+    },
+    {
+      "category_key": "fishing-gear",
+      "category_name": "Fishing Gear",
+      "landing_slug": "mallflare-hub-fishing-gear-bd56c01af1",
+      "listed_product_count": 46,
+      "monthly_search_demand": 2717940,
+      "taxonomy_path": "Sports & Outdoor Gear > Fishing Gear",
+      "url": "https://mallflare.com/mallflare-hub-fishing-gear-bd56c01af1"
+    },
+    {
+      "category_key": "gift-wrapping",
+      "category_name": "Gift Wrapping",
+      "landing_slug": "mallflare-hub-gift-wrapping-8bfd7bfa5d",
+      "listed_product_count": 46,
+      "monthly_search_demand": 238010,
+      "taxonomy_path": "Crafts & Party Supplies > Gift Wrapping",
+      "url": "https://mallflare.com/mallflare-hub-gift-wrapping-8bfd7bfa5d"
+    },
+    {
+      "category_key": "keyboards-pianos",
+      "category_name": "Keyboards & Pianos",
+      "landing_slug": "mallflare-hub-keyboards-pianos-65f8e49fab",
+      "listed_product_count": 46,
+      "monthly_search_demand": 220250,
+      "taxonomy_path": "Musical Instruments & Pro Audio > Keyboards & Pianos",
+      "url": "https://mallflare.com/mallflare-hub-keyboards-pianos-65f8e49fab"
+    },
+    {
+      "category_key": "dolls-bears-plush",
+      "category_name": "Dolls, Bears & Plush",
+      "landing_slug": "mallflare-hub-dolls-bears-plush-e8d1864546",
+      "listed_product_count": 45,
+      "monthly_search_demand": 688320,
+      "taxonomy_path": "Toys, Games & Hobbies > Dolls, Bears & Plush",
+      "url": "https://mallflare.com/mallflare-hub-dolls-bears-plush-e8d1864546"
+    },
+    {
+      "category_key": "ppe-loto-workplace-safety",
+      "category_name": "PPE, LOTO & Workplace Safety",
+      "landing_slug": "mallflare-hub-ppe-loto-workplace-safety-907482726f",
+      "listed_product_count": 45,
+      "monthly_search_demand": 173130,
+      "taxonomy_path": "Industrial MRO & Facility Supplies > PPE, LOTO & Workplace Safety",
+      "url": "https://mallflare.com/mallflare-hub-ppe-loto-workplace-safety-907482726f"
+    },
+    {
+      "category_key": "vehicle-recovery",
+      "category_name": "Vehicle Recovery Gear",
+      "landing_slug": "mallflare-hub-vehicle-recovery-7ae2b7d469",
+      "listed_product_count": 44,
+      "monthly_search_demand": 147700,
+      "taxonomy_path": "Car Accessories > Vehicle Recovery Gear",
+      "url": "https://mallflare.com/mallflare-hub-vehicle-recovery-7ae2b7d469"
+    },
+    {
+      "category_key": "marine-steering-controls-propellers",
+      "category_name": "Steering, Controls & Propellers",
+      "landing_slug": "mallflare-hub-marine-steering-controls-propellers-d58351922f",
+      "listed_product_count": 44,
+      "monthly_search_demand": 17380,
+      "taxonomy_path": "Boats, Marine Systems & Equipment > Steering, Controls & Propellers",
+      "url": "https://mallflare.com/mallflare-hub-marine-steering-controls-propellers-d58351922f"
+    },
+    {
+      "category_key": "food-storage-containers",
+      "category_name": "Food Storage & Containers",
+      "landing_slug": "mallflare-hub-food-storage-containers-5a2ae040e5",
+      "listed_product_count": 43,
+      "monthly_search_demand": 258470,
+      "taxonomy_path": "Kitchen Gear > Food Storage & Containers",
+      "url": "https://mallflare.com/mallflare-hub-food-storage-containers-5a2ae040e5"
+    },
+    {
+      "category_key": "iem-earphones",
+      "category_name": "In-Ear Earphones",
+      "landing_slug": "mallflare-hub-iem-earphones-cd7e19a657",
+      "listed_product_count": 42,
+      "monthly_search_demand": 1639890,
+      "taxonomy_path": "Consumer Electronics > Audio & Headphones > In-Ear Earphones",
+      "url": "https://mallflare.com/mallflare-hub-iem-earphones-cd7e19a657"
+    },
+    {
+      "category_key": "motorcycle-parts-accessories",
+      "category_name": "Motorcycle Parts & Accessories",
+      "landing_slug": "mallflare-hub-motorcycle-parts-accessories-196dbc948e",
+      "listed_product_count": 42,
+      "monthly_search_demand": 725030,
+      "taxonomy_path": "Motorcycles, ATVs, UTVs & Powersports > Motorcycle Parts & Accessories",
+      "url": "https://mallflare.com/mallflare-hub-motorcycle-parts-accessories-196dbc948e"
+    },
+    {
+      "category_key": "projectors-screens",
+      "category_name": "Projectors & Screens",
+      "landing_slug": "mallflare-hub-projectors-screens-a82ddc34c5",
+      "listed_product_count": 42,
+      "monthly_search_demand": 428520,
+      "taxonomy_path": "Consumer Electronics > TV, Video & Home Theater > Projectors & Screens",
+      "url": "https://mallflare.com/mallflare-hub-projectors-screens-a82ddc34c5"
+    },
+    {
+      "category_key": "commercial-cleaning-janitorial",
+      "category_name": "Commercial Cleaning & Janitorial",
+      "landing_slug": "mallflare-hub-commercial-cleaning-janitorial-2e4e56ccc4",
+      "listed_product_count": 42,
+      "monthly_search_demand": 159580,
+      "taxonomy_path": "Industrial MRO & Facility Supplies > Commercial Cleaning & Janitorial",
+      "url": "https://mallflare.com/mallflare-hub-commercial-cleaning-janitorial-2e4e56ccc4"
+    },
+    {
+      "category_key": "presses-brakes-shears-metal-forming",
+      "category_name": "Presses, Brakes, Shears & Metal Forming",
+      "landing_slug": "mallflare-hub-presses-brakes-shears-metal-forming-53b8be12dc",
+      "listed_product_count": 42,
+      "monthly_search_demand": 27560,
+      "taxonomy_path": "Industrial Machinery & Manufacturing > Presses, Brakes, Shears & Metal Forming",
+      "url": "https://mallflare.com/mallflare-hub-presses-brakes-shears-metal-forming-53b8be12dc"
+    },
+    {
+      "category_key": "tv-video-home-theater",
+      "category_name": "TV, Video & Home Theater",
+      "landing_slug": "mallflare-hub-tv-video-home-theater-0c17f85d5c",
+      "listed_product_count": 41,
+      "monthly_search_demand": 3742080,
+      "taxonomy_path": "Consumer Electronics > TV, Video & Home Theater",
+      "url": "https://mallflare.com/mallflare-hub-tv-video-home-theater-0c17f85d5c"
+    },
+    {
+      "category_key": "human-powered-water-sports",
+      "category_name": "Human-Powered Water Sports",
+      "landing_slug": "mallflare-hub-human-powered-water-sports-8bbf639829",
+      "listed_product_count": 40,
+      "monthly_search_demand": 1242660,
+      "taxonomy_path": "Sports & Outdoor Gear > Human-Powered Water Sports",
+      "url": "https://mallflare.com/mallflare-hub-human-powered-water-sports-8bbf639829"
+    },
+    {
+      "category_key": "tripods-bags-supports",
+      "category_name": "Tripods, Bags & Supports",
+      "landing_slug": "mallflare-hub-tripods-bags-supports-c0ba46fa3c",
+      "listed_product_count": 40,
+      "monthly_search_demand": 21730,
+      "taxonomy_path": "Cameras & Photo Gear > Tripods, Bags & Supports",
+      "url": "https://mallflare.com/mallflare-hub-tripods-bags-supports-c0ba46fa3c"
+    },
+    {
+      "category_key": "stationery-school-office",
+      "category_name": "Stationery, School & Office Consumables",
+      "landing_slug": "mallflare-hub-stationery-school-office-6cc817fac1",
+      "listed_product_count": 39,
+      "monthly_search_demand": 216880,
+      "taxonomy_path": "Office & Business > Stationery, School & Office Consumables",
+      "url": "https://mallflare.com/mallflare-hub-stationery-school-office-6cc817fac1"
+    },
+    {
+      "category_key": "coffee-beverage-bar-equipment",
+      "category_name": "Coffee, Beverage & Bar Equipment",
+      "landing_slug": "mallflare-hub-coffee-beverage-bar-equipment-bae43afb4e",
+      "listed_product_count": 39,
+      "monthly_search_demand": 204710,
+      "taxonomy_path": "Commercial Kitchens & Foodservice Equipment > Coffee, Beverage & Bar Equipment",
+      "url": "https://mallflare.com/mallflare-hub-coffee-beverage-bar-equipment-bae43afb4e"
+    },
+    {
+      "category_key": "thermal-borescope-visual-inspection",
+      "category_name": "Thermal Cameras, Borescopes & Visual Inspection",
+      "landing_slug": "mallflare-hub-thermal-borescope-visual-inspection-03b740a184",
+      "listed_product_count": 39,
+      "monthly_search_demand": 101240,
+      "taxonomy_path": "Test, Measurement & Laboratory Equipment > Thermal Cameras, Borescopes & Visual Inspection",
+      "url": "https://mallflare.com/mallflare-hub-thermal-borescope-visual-inspection-03b740a184"
+    },
+    {
+      "category_key": "cranes-hoists-aerial-lifts",
+      "category_name": "Cranes, Hoists & Aerial Lifts",
+      "landing_slug": "mallflare-hub-cranes-hoists-aerial-lifts-d50af0cf95",
+      "listed_product_count": 38,
+      "monthly_search_demand": 148430,
+      "taxonomy_path": "Worksite & Heavy Equipment > Cranes, Hoists & Aerial Lifts",
+      "url": "https://mallflare.com/mallflare-hub-cranes-hoists-aerial-lifts-d50af0cf95"
+    },
+    {
+      "category_key": "rc-toys",
+      "category_name": "RC Toys",
+      "landing_slug": "mallflare-hub-rc-toys-214a0c6755",
+      "listed_product_count": 37,
+      "monthly_search_demand": 1487280,
+      "taxonomy_path": "Toys, Games & Hobbies > RC Toys",
+      "url": "https://mallflare.com/mallflare-hub-rc-toys-214a0c6755"
+    },
+    {
+      "category_key": "measuring-layout-tools",
+      "category_name": "Measuring & Layout Tools",
+      "landing_slug": "mallflare-hub-measuring-layout-tools-a2f6ba83fc",
+      "listed_product_count": 37,
+      "monthly_search_demand": 402960,
+      "taxonomy_path": "Tools & Home Improvement > Measuring & Layout Tools",
+      "url": "https://mallflare.com/mallflare-hub-measuring-layout-tools-a2f6ba83fc"
+    },
+    {
+      "category_key": "speakers-subwoofers",
+      "category_name": "Home Theater Speakers & Subwoofers",
+      "landing_slug": "mallflare-hub-speakers-subwoofers-5c1c0d7e89",
+      "listed_product_count": 37,
+      "monthly_search_demand": 289270,
+      "taxonomy_path": "Consumer Electronics > TV, Video & Home Theater > Home Theater Speakers & Subwoofers",
+      "url": "https://mallflare.com/mallflare-hub-speakers-subwoofers-5c1c0d7e89"
+    },
+    {
+      "category_key": "hair-styling-tools",
+      "category_name": "Hair Styling Tools",
+      "landing_slug": "mallflare-hub-hair-styling-tools-25ce94dfe7",
+      "listed_product_count": 36,
+      "monthly_search_demand": 572490,
+      "taxonomy_path": "Beauty & Personal Care > Hair Styling Tools",
+      "url": "https://mallflare.com/mallflare-hub-hair-styling-tools-25ce94dfe7"
+    },
+    {
+      "category_key": "power-cables-connectors-combiners",
+      "category_name": "Cables, Connectors & Combiner Equipment",
+      "landing_slug": "mallflare-hub-power-cables-connectors-combiners-e1ec0d3763",
+      "listed_product_count": 36,
+      "monthly_search_demand": 476130,
+      "taxonomy_path": "Energy Systems & Power Infrastructure > Cables, Connectors & Combiner Equipment",
+      "url": "https://mallflare.com/mallflare-hub-power-cables-connectors-combiners-e1ec0d3763"
+    },
+    {
+      "category_key": "detailing-tools-lighting",
+      "category_name": "Detailing Tools & Inspection Lighting",
+      "landing_slug": "mallflare-hub-detailing-tools-lighting-d999c16447",
+      "listed_product_count": 36,
+      "monthly_search_demand": 316780,
+      "taxonomy_path": "Car Accessories > Car Care > Detailing Tools & Inspection Lighting",
+      "url": "https://mallflare.com/mallflare-hub-detailing-tools-lighting-d999c16447"
+    },
+    {
+      "category_key": "sports-performance",
+      "category_name": "Sports Performance",
+      "landing_slug": "mallflare-hub-sports-performance-35494e0f02",
+      "listed_product_count": 35,
+      "monthly_search_demand": 594760,
+      "taxonomy_path": "Nutrition & Supplements > Sports Performance",
+      "url": "https://mallflare.com/mallflare-hub-sports-performance-35494e0f02"
+    },
+    {
+      "category_key": "smart-home-electronics",
+      "category_name": "Smart Home Electronics",
+      "landing_slug": "mallflare-hub-smart-home-electronics-deec15cf5f",
+      "listed_product_count": 35,
+      "monthly_search_demand": 362130,
+      "taxonomy_path": "Consumer Electronics > Smart Home Electronics",
+      "url": "https://mallflare.com/mallflare-hub-smart-home-electronics-deec15cf5f"
+    },
+    {
+      "category_key": "clamps-jigs-joinery",
+      "category_name": "Woodworking Clamps, Jigs & Joinery",
+      "landing_slug": "mallflare-hub-clamps-jigs-joinery-9ec793c768",
+      "listed_product_count": 35,
+      "monthly_search_demand": 149780,
+      "taxonomy_path": "Tools & Home Improvement > Woodworking Tools > Woodworking Clamps, Jigs & Joinery",
+      "url": "https://mallflare.com/mallflare-hub-clamps-jigs-joinery-9ec793c768"
+    },
+    {
+      "category_key": "tabletop-serving-buffet",
+      "category_name": "Tabletop, Serving & Buffet Equipment",
+      "landing_slug": "mallflare-hub-tabletop-serving-buffet-51c25264cb",
+      "listed_product_count": 35,
+      "monthly_search_demand": 133960,
+      "taxonomy_path": "Commercial Kitchens & Foodservice Equipment > Tabletop, Serving & Buffet Equipment",
+      "url": "https://mallflare.com/mallflare-hub-tabletop-serving-buffet-51c25264cb"
+    },
+    {
+      "category_key": "fire-protection-signs-facility-security",
+      "category_name": "Fire Protection, Signs & Facility Security",
+      "landing_slug": "mallflare-hub-fire-protection-signs-facility-security-e1414b2d24",
+      "listed_product_count": 35,
+      "monthly_search_demand": 132940,
+      "taxonomy_path": "Industrial MRO & Facility Supplies > Fire Protection, Signs & Facility Security",
+      "url": "https://mallflare.com/mallflare-hub-fire-protection-signs-facility-security-e1414b2d24"
+    },
+    {
+      "category_key": "snacks-tea-coffee",
+      "category_name": "Snacks, Tea & Coffee",
+      "landing_slug": "mallflare-hub-snacks-tea-coffee-90ef8751b4",
+      "listed_product_count": 34,
+      "monthly_search_demand": 1113980,
+      "taxonomy_path": "Food & Beverages > Snacks, Tea & Coffee",
+      "url": "https://mallflare.com/mallflare-hub-snacks-tea-coffee-90ef8751b4"
+    },
+    {
+      "category_key": "fishing-hooks-lures",
+      "category_name": "Fishing Hooks, Lures & Baits",
+      "landing_slug": "mallflare-hub-fishing-hooks-lures-42c35119d1",
+      "listed_product_count": 34,
+      "monthly_search_demand": 668870,
+      "taxonomy_path": "Sports & Outdoor Gear > Fishing Gear > Fishing Hooks, Lures & Baits",
+      "url": "https://mallflare.com/mallflare-hub-fishing-hooks-lures-42c35119d1"
+    },
+    {
+      "category_key": "emergency-tire",
+      "category_name": "Emergency Tire Tools",
+      "landing_slug": "mallflare-hub-emergency-tire-c9a0d34838",
+      "listed_product_count": 33,
+      "monthly_search_demand": 277920,
+      "taxonomy_path": "Car Accessories > Emergency Tire Tools",
+      "url": "https://mallflare.com/mallflare-hub-emergency-tire-c9a0d34838"
+    },
+    {
+      "category_key": "electrician-hand-tools",
+      "category_name": "Electrician Hand Tools",
+      "landing_slug": "mallflare-hub-electrician-hand-tools-6399a84c9e",
+      "listed_product_count": 33,
+      "monthly_search_demand": 159730,
+      "taxonomy_path": "Tools & Home Improvement > Electrician Hand Tools",
+      "url": "https://mallflare.com/mallflare-hub-electrician-hand-tools-6399a84c9e"
+    },
+    {
+      "category_key": "sunglasses-eyewear",
+      "category_name": "Sunglasses & Eyewear",
+      "landing_slug": "mallflare-hub-sunglasses-eyewear-1c42079b7a",
+      "listed_product_count": 32,
+      "monthly_search_demand": 721950,
+      "taxonomy_path": "Fashion, Bags & Luggage > Sunglasses & Eyewear",
+      "url": "https://mallflare.com/mallflare-hub-sunglasses-eyewear-1c42079b7a"
+    },
+    {
+      "category_key": "pos-retail-supplies",
+      "category_name": "POS & Retail Supplies",
+      "landing_slug": "mallflare-hub-pos-retail-supplies-65aeb2c096",
+      "listed_product_count": 32,
+      "monthly_search_demand": 81400,
+      "taxonomy_path": "Office & Business > POS & Retail Supplies",
+      "url": "https://mallflare.com/mallflare-hub-pos-retail-supplies-65aeb2c096"
+    },
+    {
+      "category_key": "marine-engines-propulsion",
+      "category_name": "Marine Engines & Propulsion",
+      "landing_slug": "mallflare-hub-marine-engines-propulsion-7411d0c5fd",
+      "listed_product_count": 31,
+      "monthly_search_demand": 600170,
+      "taxonomy_path": "Boats, Marine Systems & Equipment > Marine Engines & Propulsion",
+      "url": "https://mallflare.com/mallflare-hub-marine-engines-propulsion-7411d0c5fd"
+    },
+    {
+      "category_key": "tennis-racquet-sports",
+      "category_name": "Tennis & Racquet Sports",
+      "landing_slug": "mallflare-hub-tennis-racquet-sports-c7e94810ea",
+      "listed_product_count": 31,
+      "monthly_search_demand": 537970,
+      "taxonomy_path": "Sports & Outdoor Gear > Tennis & Racquet Sports",
+      "url": "https://mallflare.com/mallflare-hub-tennis-racquet-sports-c7e94810ea"
+    },
+    {
+      "category_key": "hvac-replacement-parts",
+      "category_name": "HVAC Replacement Parts",
+      "landing_slug": "mallflare-hub-hvac-replacement-parts-8e018c915c",
+      "listed_product_count": 31,
+      "monthly_search_demand": 104540,
+      "taxonomy_path": "HVAC, Refrigeration & Service Equipment > HVAC Replacement Parts",
+      "url": "https://mallflare.com/mallflare-hub-hvac-replacement-parts-8e018c915c"
+    },
+    {
+      "category_key": "ergonomic-office",
+      "category_name": "Ergonomic Office Gear",
+      "landing_slug": "mallflare-hub-ergonomic-office-ae5461d62b",
+      "listed_product_count": 30,
+      "monthly_search_demand": 380790,
+      "taxonomy_path": "Office & Business > Ergonomic Office Gear",
+      "url": "https://mallflare.com/mallflare-hub-ergonomic-office-ae5461d62b"
+    },
+    {
+      "category_key": "camping-lanterns-lights",
+      "category_name": "Camping Lanterns & Lights",
+      "landing_slug": "mallflare-hub-camping-lanterns-lights-92312d1b37",
+      "listed_product_count": 30,
+      "monthly_search_demand": 71250,
+      "taxonomy_path": "Sports & Outdoor Gear > Camping & Hiking > Camping Lanterns & Lights",
+      "url": "https://mallflare.com/mallflare-hub-camping-lanterns-lights-92312d1b37"
+    },
+    {
+      "category_key": "over-ear-headphones",
+      "category_name": "Over-Ear Headphones",
+      "landing_slug": "mallflare-hub-over-ear-headphones-eea79053c7",
+      "listed_product_count": 29,
+      "monthly_search_demand": 1263920,
+      "taxonomy_path": "Consumer Electronics > Audio & Headphones > Over-Ear Headphones",
+      "url": "https://mallflare.com/mallflare-hub-over-ear-headphones-eea79053c7"
+    },
+    {
+      "category_key": "rv-camper-systems-accessories",
+      "category_name": "RV & Camper Systems and Accessories",
+      "landing_slug": "mallflare-hub-rv-camper-systems-accessories-cc48da648d",
+      "listed_product_count": 29,
+      "monthly_search_demand": 786010,
+      "taxonomy_path": "Car Accessories > RV & Camper Systems and Accessories",
+      "url": "https://mallflare.com/mallflare-hub-rv-camper-systems-accessories-cc48da648d"
+    },
+    {
+      "category_key": "picture-frames-photo-displays",
+      "category_name": "Picture Frames & Photo Displays",
+      "landing_slug": "mallflare-hub-picture-frames-photo-displays-4f805cf308",
+      "listed_product_count": 29,
+      "monthly_search_demand": 777230,
+      "taxonomy_path": "Home & Household > Picture Frames & Photo Displays",
+      "url": "https://mallflare.com/mallflare-hub-picture-frames-photo-displays-4f805cf308"
+    },
+    {
+      "category_key": "fishing-reels",
+      "category_name": "Fishing Reels",
+      "landing_slug": "mallflare-hub-fishing-reels-a32cb5cb13",
+      "listed_product_count": 29,
+      "monthly_search_demand": 735000,
+      "taxonomy_path": "Sports & Outdoor Gear > Fishing Gear > Fishing Reels",
+      "url": "https://mallflare.com/mallflare-hub-fishing-reels-a32cb5cb13"
+    },
+    {
+      "category_key": "roofing-gutters-waterproofing",
+      "category_name": "Roofing, Gutters & Waterproofing",
+      "landing_slug": "mallflare-hub-roofing-gutters-waterproofing-a81efa674e",
+      "listed_product_count": 29,
+      "monthly_search_demand": 390480,
+      "taxonomy_path": "Building Materials, Products & Prefab Systems > Roofing, Gutters & Waterproofing",
+      "url": "https://mallflare.com/mallflare-hub-roofing-gutters-waterproofing-a81efa674e"
+    },
+    {
+      "category_key": "construction-fasteners-anchors",
+      "category_name": "Construction Fasteners & Anchors",
+      "landing_slug": "mallflare-hub-construction-fasteners-anchors-552011d86b",
+      "listed_product_count": 29,
+      "monthly_search_demand": 73810,
+      "taxonomy_path": "Building Materials, Products & Prefab Systems > Construction Fasteners & Anchors",
+      "url": "https://mallflare.com/mallflare-hub-construction-fasteners-anchors-552011d86b"
+    },
+    {
+      "category_key": "powersports-luggage-storage-towing",
+      "category_name": "Luggage, Storage & Towing",
+      "landing_slug": "mallflare-hub-powersports-luggage-storage-towing-2f2f76ee80",
+      "listed_product_count": 29,
+      "monthly_search_demand": 11510,
+      "taxonomy_path": "Motorcycles, ATVs, UTVs & Powersports > Luggage, Storage & Towing",
+      "url": "https://mallflare.com/mallflare-hub-powersports-luggage-storage-towing-2f2f76ee80"
+    },
+    {
+      "category_key": "outdoor-cooking",
+      "category_name": "Outdoor Cooking",
+      "landing_slug": "mallflare-hub-outdoor-cooking-deaa97ff1a",
+      "listed_product_count": 28,
+      "monthly_search_demand": 3506570,
+      "taxonomy_path": "Sports & Outdoor Gear > Outdoor Cooking",
+      "url": "https://mallflare.com/mallflare-hub-outdoor-cooking-deaa97ff1a"
+    },
+    {
+      "category_key": "board-games-puzzles",
+      "category_name": "Board Games & Puzzles",
+      "landing_slug": "mallflare-hub-board-games-puzzles-9b4e7c1db0",
+      "listed_product_count": 28,
+      "monthly_search_demand": 1231590,
+      "taxonomy_path": "Toys, Games & Hobbies > Board Games & Puzzles",
+      "url": "https://mallflare.com/mallflare-hub-board-games-puzzles-9b4e7c1db0"
+    },
+    {
+      "category_key": "lubricants-adhesives-sealants-tapes",
+      "category_name": "Lubricants, Adhesives, Sealants & Tapes",
+      "landing_slug": "mallflare-hub-lubricants-adhesives-sealants-tapes-3a6487a4ef",
+      "listed_product_count": 28,
+      "monthly_search_demand": 837670,
+      "taxonomy_path": "Industrial MRO & Facility Supplies > Lubricants, Adhesives, Sealants & Tapes",
+      "url": "https://mallflare.com/mallflare-hub-lubricants-adhesives-sealants-tapes-3a6487a4ef"
+    },
+    {
+      "category_key": "sleep-comfort",
+      "category_name": "Sleep Comfort",
+      "landing_slug": "mallflare-hub-sleep-comfort-76b2f15ff6",
+      "listed_product_count": 28,
+      "monthly_search_demand": 434440,
+      "taxonomy_path": "Home & Household > Sleep Comfort",
+      "url": "https://mallflare.com/mallflare-hub-sleep-comfort-76b2f15ff6"
+    },
+    {
+      "category_key": "aquarium-tanks",
+      "category_name": "Aquarium Tanks & Stands",
+      "landing_slug": "mallflare-hub-aquarium-tanks-ef040adafc",
+      "listed_product_count": 28,
+      "monthly_search_demand": 402820,
+      "taxonomy_path": "Pet Supplies > Aquarium & Fish Supplies > Aquarium Tanks & Stands",
+      "url": "https://mallflare.com/mallflare-hub-aquarium-tanks-ef040adafc"
+    },
+    {
+      "category_key": "smart-cleaning",
+      "category_name": "Smart Cleaning",
+      "landing_slug": "mallflare-hub-smart-cleaning-52add2022c",
+      "listed_product_count": 28,
+      "monthly_search_demand": 193980,
+      "taxonomy_path": "Home & Household > Smart Cleaning",
+      "url": "https://mallflare.com/mallflare-hub-smart-cleaning-52add2022c"
+    },
+    {
+      "category_key": "bindery-print-finishing",
+      "category_name": "Bindery & Print Finishing",
+      "landing_slug": "mallflare-hub-bindery-print-finishing-929370ee3c",
+      "listed_product_count": 28,
+      "monthly_search_demand": 24320,
+      "taxonomy_path": "Office & Business > Bindery & Print Finishing",
+      "url": "https://mallflare.com/mallflare-hub-bindery-print-finishing-929370ee3c"
+    }
+  ]
+}

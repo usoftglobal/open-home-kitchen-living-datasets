@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "title": "MallFlare Cross-Category Retail Catalog & Logistics Specifications Dataset (2026.12)",
+    "upload_type": "dataset",
+    "description": "<p>Open retail taxonomy and SKU logistics specifications dataset derived from <a href=\"https://mallflare.com/\">MallFlare (mallflare.com)</a>. Includes 1,000 published product records (<code>products.csv</code>) and 250 category hub benchmarks (<code>buying_guides.json</code>) as of 2026-12-18.</p>",
+    "creators": [
+      {
+        "name": "Skillflare Data Research",
+        "affiliation": "Skillflare Open Data Initiative"
+      }
+    ],
+    "keywords": [
+      "ecommerce",
+      "retail taxonomy",
+      "SKU specifications",
+      "logistics dimensions",
+      "mallflare.com"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "eng",
+    "version": "2026.12",
+    "related_identifiers": [
+      {
+        "identifier": "https://mallflare.com/",
+        "relation": "isDerivedFrom",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "https://github.com/usoftglobal/open-home-kitchen-living-datasets/tree/main/datasets/mallflare",
+        "relation": "isSupplementTo",
+        "resource_type": "dataset"
+      }
+    ]
+  }
+}

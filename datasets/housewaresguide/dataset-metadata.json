@@ -1,0 +1,18 @@
+{
+  "title": "Housewares Guide Home Gear Specs & Guides",
+  "id": "usoftglobal/housewaresguide-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "1,177 Home Gear & Housewares product specs, USD price bands & 250 buying guides.",
+  "description": "Structured open dataset of 1,177 verified home gear & housewares product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 21 categories. Curated from Housewares Guide (https://housewaresguide.com/en) and live buying guides (https://housewaresguide.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "home-gear-housewares",
+    "housewaresguide"
+  ]
+}

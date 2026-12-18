@@ -1,0 +1,18 @@
+{
+  "title": "Kitchen Gear Wise Appliances & Cookware Specs",
+  "id": "usoftglobal/kitchengearwise-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "1,200 Kitchen Gear & Appliances product specs, USD price bands & 250 buying gui…",
+  "description": "Structured open dataset of 1,200 verified kitchen gear & appliances product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 34 categories. Curated from Kitchen Gear Wise (https://kitchengearwise.com/en) and live buying guides (https://kitchengearwise.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "kitchen-gear-appliances",
+    "kitchengearwise"
+  ]
+}

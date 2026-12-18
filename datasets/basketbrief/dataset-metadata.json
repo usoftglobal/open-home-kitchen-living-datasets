@@ -1,0 +1,18 @@
+{
+  "title": "Basket Brief Everyday Essentials Specs",
+  "id": "usoftglobal/basketbrief-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "640 Grocery & Everyday Essentials product specs, USD price bands & 250 buying g…",
+  "description": "Structured open dataset of 640 verified grocery & everyday essentials product entities (with real observed USD market price bands and technical specs) and 250 structured buying guides with buyer FAQs across 12 categories. Curated from Basket Brief (https://basketbrief.com/en) and live buying guides (https://basketbrief.com/en/guides). Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "product-specs",
+    "buying-guides",
+    "grocery-everyday-essentials",
+    "basketbrief"
+  ]
+}

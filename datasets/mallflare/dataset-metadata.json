@@ -1,0 +1,18 @@
+{
+  "title": "MallFlare Cross-Category Retail Catalog Specs",
+  "id": "usoftglobal/mallflare-specs-guides",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "1,000 retail SKU logistics specs & 250 taxonomy hubs from MallFlare.",
+  "description": "Open cross-category retail catalog dataset from MallFlare (https://mallflare.com/), covering 250 active storefront category hubs (of 547 total) and 1,000 published SKUs with package weights, dimensions, variant counts, and fulfillment region metadata. Licensed under CC-BY-4.0.",
+  "keywords": [
+    "ecommerce",
+    "retail-catalog",
+    "logistics",
+    "sku-specs",
+    "mallflare"
+  ]
+}

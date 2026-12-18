@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "title": "Kitchen Gear Wise: Kitchen Gear & Appliances Product Specifications, Price Bands & Buying Guides Dataset (2026.12)",
+    "upload_type": "dataset",
+    "description": "<p>Structured open dataset for <strong>Kitchen Gear & Appliances</strong> curated from <a href=\"https://kitchengearwise.com/en\">Kitchen Gear Wise (kitchengearwise.com)</a>. Contains 1,200 verified product entities with observed USD market price ranges and technical specifications (<code>products.csv</code>), plus 250 structured buying guides with FAQs and selection criteria (<code>buying_guides.json</code>) spanning 34 categories (of 4,371 live guides in source as of 2026-12-18).</p>",
+    "creators": [
+      {
+        "name": "Skillflare Data Research",
+        "affiliation": "Skillflare Open Data Initiative"
+      }
+    ],
+    "keywords": [
+      "Kitchen Gear & Appliances",
+      "product specifications",
+      "buying guides",
+      "price benchmarks",
+      "open dataset",
+      "kitchengearwise.com"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "eng",
+    "version": "2026.12",
+    "related_identifiers": [
+      {
+        "identifier": "https://kitchengearwise.com/en",
+        "relation": "isDerivedFrom",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "https://github.com/usoftglobal/open-home-kitchen-living-datasets/tree/main/datasets/kitchengearwise",
+        "relation": "isSupplementTo",
+        "resource_type": "dataset"
+      }
+    ]
+  }
+}
